@@ -1,21 +1,30 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { MotionProvider, ScrollKeyline } from '@/components/MotionPrimitives';
+import { Navbar } from '@/components/Navbar';
+import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Coming Soon | Keyline Growth Partners Limited',
-  description: 'A new home for Keyline Growth Partners is in the works. Get in touch with our team.',
+  title: {
+    default: 'Keyline Growth Partners Limited | Strategy, Partnership, Execution, Growth',
+    template: '%s | Keyline Growth Partners Limited',
+  },
+  description:
+    'Keyline Growth Partners Limited is a Nigerian sales outsourcing firm recruiting, deploying, and managing field sales executives, telesales agents, and merchandisers across all six geopolitical zones of Nigeria.',
   keywords: [
-    'Keyline Growth Partners',
+    'Keyline Growth Partners Limited',
     'Sales Outsourcing Nigeria',
-    'Field Sales Management',
-    'Telesales Agents Lagos',
-    'Merchandising Nigeria',
-    'Olumide Owoeye',
-    'Keyline Group'
+    'Field Sales Management Nigeria',
+    'Telesales Outsourcing Lagos',
+    'Merchandising & Retail Execution Nigeria',
+    'Sales Process Outsourcing SPO',
+    'Sales Advisory Playbooks MSME',
+    'Dr. Olumide Owoeye',
   ],
   openGraph: {
-    title: 'Coming Soon | Keyline Growth Partners Limited',
-    description: 'A new home for Keyline Growth Partners is in the works.',
+    title: 'Keyline Growth Partners Limited | Building Strategic Partnership for Sustainable Growth',
+    description:
+      'Disciplined, auditable sales execution across all six geopolitical zones of Nigeria. Field Sales, Telesales, SPO, Merchandising, and Sales Advisory.',
     url: 'https://keylinegroup.com.ng',
     siteName: 'Keyline Growth Partners Limited',
     locale: 'en_NG',
@@ -30,8 +39,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#FAF7F2] text-[#1A1E24] antialiased selection:bg-[#F56900] selection:text-white">
-        {children}
+      <body className="min-h-screen bg-[#FAF7F2] text-[#121C32] antialiased selection:bg-[#F56900] selection:text-white flex flex-col">
+        <MotionProvider>
+          <ScrollKeyline />
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );
