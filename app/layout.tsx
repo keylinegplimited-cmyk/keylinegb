@@ -10,10 +10,10 @@ export const metadata: Metadata = {
     template: '%s | Keyline Growth Partners Limited',
   },
   description:
-    'Keyline Growth Partners Limited is a Nigerian sales outsourcing firm recruiting, deploying, and managing field sales executives, telesales agents, and merchandisers across all six geopolitical zones of Nigeria.',
+    'Keyline Growth Partners Limited provides outsourcing, recruitment, and consulting support across all six geopolitical zones of Nigeria.',
   keywords: [
     'Keyline Growth Partners Limited',
-    'Sales Outsourcing Nigeria',
+    'Outsourcing Recruitment Consulting Nigeria',
     'Field Sales Management Nigeria',
     'Telesales Outsourcing Lagos',
     'Merchandising & Retail Execution Nigeria',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Keyline Growth Partners Limited | Building Strategic Partnership for Sustainable Growth',
     description:
-      'Disciplined, auditable sales execution across all six geopolitical zones of Nigeria. Field Sales, Telesales, SPO, Merchandising, and Sales Advisory.',
+      'Outsourcing, recruitment, and consulting support across all six geopolitical zones of Nigeria.',
     url: 'https://keylinegroup.com.ng',
     siteName: 'Keyline Growth Partners Limited',
     locale: 'en_NG',

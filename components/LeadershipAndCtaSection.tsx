@@ -12,7 +12,6 @@ import {
   StaggerGrid,
   StaggerItem,
 } from '@/components/MotionPrimitives';
-import { ParticlePortrait } from '@/components/ParticlePortrait';
 import { VenomButton } from '@/components/VenomButton';
 
 export function LeadershipAndCtaSection() {
@@ -55,10 +54,14 @@ export function LeadershipAndCtaSection() {
                   scaleRange={[0.98, 1.01]}
                   className="relative mx-auto max-w-sm lg:max-w-none"
                 >
-                  <ParticlePortrait
-                    src={managingPartner.image}
-                    alt={`${managingPartner.name}, ${managingPartner.role}`}
-                  />
+                  <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] rounded-tl-[72px] shadow-framer">
+                    <Image
+                      src={managingPartner.image}
+                      alt={`${managingPartner.name}, ${managingPartner.role}`}
+                      fill
+                      className="object-cover object-top"
+                    />
+                  </div>
                 </ScrollParallax>
               </div>
 

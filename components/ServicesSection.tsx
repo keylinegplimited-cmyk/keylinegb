@@ -48,16 +48,16 @@ export function ServicesSection() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
               <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#F56900]">
-                Sales Outsourcing Architecture
+                Outsourcing, Recruitment & Consulting
               </span>
               <h2 className="mt-1 font-display text-3xl font-light tracking-tight text-[#121C32] sm:text-4xl">
                 OUR <strong className="font-extrabold">SERVICES</strong>
               </h2>
             </div>
             <p className="max-w-xl text-sm leading-relaxed text-[#646D7A] sm:text-base">
-              Full-spectrum commercial outsourcing built to help corporates and
-              MSMEs expand distribution, strengthen retail visibility, and grow
-              revenue without building an in-house sales force.
+              Integrated outsourcing, recruitment, and consulting built to help
+              corporates and MSMEs build capable teams, strengthen operations,
+              expand distribution, and grow reliable revenue.
             </p>
           </div>
           <ArchitecturalRule className="mt-6 mb-12" />

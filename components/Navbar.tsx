@@ -18,27 +18,12 @@ const NAV_LINKS = [
 
 export function KeylineMark({ compact = false }: { compact?: boolean }) {
   return (
-    <span className="inline-flex items-center gap-3">
-      <span
-        className={`relative grid place-items-center bg-[#F56900] text-white font-display font-extrabold tracking-tighter shadow-sm transition-transform duration-300 group-hover:scale-[1.03] ${
-          compact ? 'h-9 w-9 text-[22px]' : 'h-10 w-10 text-[25px]'
-        }`}
-        aria-hidden="true"
-      >
-        <span className="pr-1 leading-none">K</span>
-        <span className="absolute top-[2px] right-[3px] text-[12px] font-bold leading-none">
-          ↗
-        </span>
-      </span>
-      <span className="flex flex-col">
-        <span className="font-display text-[15px] font-extrabold leading-tight tracking-tight text-[#001773]">
-          Keyline Growth{' '}
-          <span className="font-semibold text-[#121C32]">Partners</span>
-        </span>
-        <span className="text-[10.5px] font-medium tracking-wide text-[#646D7A]">
-          {BRAND_INFO.tagline}
-        </span>
-      </span>
+    <span className="relative block h-[58px] w-[220px] overflow-hidden sm:h-[64px] sm:w-[244px]">
+      <img
+        src="/images/logo-header.png"
+        alt={`${BRAND_INFO.name} — ${BRAND_INFO.tagline}`}
+        className="absolute left-0 top-0 h-auto w-[600px] max-w-none sm:w-[665px]"
+      />
     </span>
   );
 }

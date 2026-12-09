@@ -224,7 +224,7 @@ export function AboutAndValuesSection() {
               </div>
 
               <div className="lg:col-span-7">
-                {/* Circular Letter Tokens */}
+                {/* Letter selectors; the selected value is explained below. */}
                 <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                   {PAID_AI_VALUES.map((val) => {
                     const isSelected = val.id === activeValue.id;
@@ -233,7 +233,9 @@ export function AboutAndValuesSection() {
                         key={val.id}
                         type="button"
                         onClick={() => setSelectedValueId(val.id)}
-                        className={`group flex items-center gap-2.5 rounded-full py-2 pl-2 pr-4 transition-all ${
+                        aria-label={`Show ${val.name}`}
+                        title={val.name}
+                        className={`group flex items-center gap-2.5 rounded-full p-1.5 transition-all ${
                           isSelected
                             ? 'bg-[#F56900] text-white shadow-lg shadow-[#F56900]/25'
                             : 'bg-white/10 text-slate-200 hover:bg-white/15 hover:text-white'
@@ -247,9 +249,6 @@ export function AboutAndValuesSection() {
                           }`}
                         >
                           {val.letter}
-                        </span>
-                        <span className="font-display text-xs font-bold">
-                          {val.name.replace('(Execution) ', '')}
                         </span>
                       </button>
                     );

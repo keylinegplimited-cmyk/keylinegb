@@ -63,6 +63,7 @@ export const BRAND_INFO = {
   shortName: 'Keyline Growth Partners',
   tagline: 'Strategy, Partnership, Execution, Growth',
   coverQuote: 'Building strategic partnership for sustainable growth',
+  positioning: 'Outsourcing, Recruitment and Consulting',
   foundedYear: 2023,
   rcNumber: '9834133',
   country: 'Nigeria',
@@ -82,24 +83,24 @@ export const HERO_METRICS = [
 
 export const ABOUT_STORY = {
   aboutHeadline:
-    'Turning fragmented, hard-to-reach markets into reliable revenue.',
+    'Turning Fragmented Markets Into Reliable Revenue',
   aboutCopy:
-    'Keyline Growth Partners Limited is a Nigerian sales outsourcing firm that helps businesses grow revenue by recruiting, deploying, and managing field sales executives, telesales agents, and merchandisers on their behalf. Founded in 2023, Keyline has grown into a nationwide operation spanning all six geopolitical zones of Nigeria, with West Africa next on the horizon.',
+    'Keyline Growth Partners Limited is a Nigerian outsourcing, recruitment, and consulting firm helping businesses build reliable revenue and stronger operations. We recruit, deploy, and manage commercial teams, while providing the consulting structure and execution support businesses need to grow. Founded in 2023, Keyline has grown into a nationwide operation spanning all six geopolitical zones of Nigeria, with West Africa next on the horizon.',
   aboutDiscipline:
     'At the core of Keyline’s model is daily discipline: our operation is backed by CRM and sales-tracking technology, and guided by our PAID-AI values, becoming a trusted execution partner for corporates and MSMEs alike.',
   storyParagraphs: [
-    'Since its founding in 2023, Keyline Growth Partners Limited has grown into a trusted sales outsourcing partner for businesses across Nigeria, managing sales accounts for hundreds of client brands spanning FMCG, agro-allied, and consumer goods sectors.',
+    'Since its founding in 2023, Keyline Growth Partners Limited has grown into a trusted outsourcing, recruitment, and consulting partner for businesses across Nigeria, supporting client brands spanning FMCG, agro-allied, and consumer goods sectors.',
     'What began as a small team managing a handful of field accounts has scaled into a nationwide operation driven by a simple conviction: that disciplined execution on the ground, not just strategy on paper, is what actually grows a brand’s market share.',
     'Keyline’s defining strength has been its partnership with distributors and ability to recruit, deploy, and manage field sales executives across all six geopolitical zones of Nigeria, combined with a rigorous daily accountability system for cash, stock, and performance.',
-    'Today, Keyline stands as proof that with the right people, the right discipline, and the right structure, a sales outsourcing partner can be trusted to represent a brand as faithfully as the brand would represent itself.',
+    'Today, Keyline stands as proof that with the right people, the right discipline, and the right structure, an outsourcing, recruitment, and consulting partner can help a business turn fragmented markets into reliable revenue.',
   ],
 } as const;
 
 export const MISSION_VISION = {
   mission:
-    'We deliver disciplined, transparent, and results-driven sales outsourcing solutions that help our clients expand into new markets, strengthen distributor relationships, and grow revenue without the cost and risk of building an in-house sales force.',
+    'We deliver disciplined outsourcing, recruitment, and consulting solutions that help our clients build capable teams, expand into new markets, strengthen operations, and grow revenue without unnecessary cost or risk.',
   vision:
-    "To be the most trusted sales execution partner for growing brands across Africa's fragmented markets.",
+    "To be the most trusted outsourcing, recruitment, and consulting partner for growing businesses across Africa's fragmented markets.",
 } as const;
 
 export const PAID_AI_VALUES: PaidValue[] = [

@@ -11,7 +11,7 @@ import { ContactFormClient } from '@/components/ContactFormClient';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Partner with Keyline Growth Partners Limited for Field Sales Outsourcing, Telesales, Sales Process Outsourcing (SPO), Merchandising, and Sales Advisory across Nigeria.',
+    'Partner with Keyline Growth Partners Limited for outsourcing, recruitment, and consulting support across Nigeria.',
 };
 
 export default function ContactPage() {
@@ -31,9 +31,9 @@ export default function ContactPage() {
             <span className="text-[#F56900]">.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#646D7A]">
-            Whether you are an established FMCG conglomerate scaling distributor
-            execution or a growing MSME seeking structured sales playbooks, let
-            us build a reliable revenue engine for your brand.
+            Whether you need an outsourced team, recruitment support, or
+            practical consulting to strengthen your business, let us help you
+            build a reliable revenue engine.
           </p>
           <ArchitecturalRule className="mt-7 mb-12" />
         </KeylineReveal>

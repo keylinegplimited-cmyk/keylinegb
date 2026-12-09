@@ -90,9 +90,9 @@ export function HeroSection() {
               transition={{ duration: 0.7, delay: 0.08, ease: KEYLINE_EASE }}
               className="mt-6 font-display text-[42px] font-extrabold leading-[1.03] tracking-[-0.038em] text-[#121C32] sm:text-[56px] xl:text-[64px]"
             >
-              Turning fragmented markets into{' '}
+              Turning Fragmented Markets Into{' '}
               <span className="relative inline-block text-[#F56900]">
-                reliable revenue
+                Reliable Revenue
                 <motion.span
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
@@ -109,11 +109,10 @@ export function HeroSection() {
               transition={{ duration: 0.65, delay: 0.16, ease: KEYLINE_EASE }}
               className="mt-6 max-w-2xl text-base leading-relaxed text-[#646D7A] sm:text-lg"
             >
-              Keyline Growth Partners Limited recruits, deploys, and manages
-              dedicated field sales executives, telesales agents, and
-              merchandisers across all six geopolitical zones of Nigeria,
-              delivering auditable execution without the cost or risk of
-              building an in-house sales force.
+              Keyline Growth Partners Limited delivers outsourcing, recruitment,
+              and consulting support for businesses across all six geopolitical
+              zones of Nigeria — from building commercial teams to strengthening
+              execution and creating reliable revenue systems.
             </motion.p>
 
             {/* Venom Gooey Primary CTA & Secondary Link */}

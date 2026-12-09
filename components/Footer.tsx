@@ -10,29 +10,18 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-5">
             <Link href="/" className="inline-flex items-center gap-3">
-              <span
-                className="relative grid h-10 w-10 place-items-center bg-[#F56900] text-white font-display text-[25px] font-extrabold tracking-tighter"
-                aria-hidden="true"
-              >
-                <span className="pr-1 leading-none">K</span>
-                <span className="absolute top-[2px] right-[3px] text-[12px] font-bold leading-none">
-                  ↗
-                </span>
-              </span>
-              <span className="flex flex-col">
-                <span className="font-display text-base font-extrabold tracking-tight text-white">
-                  {BRAND_INFO.name}
-                </span>
-                <span className="text-[11px] font-medium tracking-wide text-slate-400">
-                  {BRAND_INFO.tagline}
-                </span>
+              <span className="relative block h-[58px] w-[250px] overflow-hidden">
+                <img
+                  src="/images/logo-header.png"
+                  alt={`${BRAND_INFO.name} — ${BRAND_INFO.tagline}`}
+                  className="absolute left-0 top-0 h-auto w-[680px] max-w-none"
+                />
               </span>
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300">
-              {BRAND_INFO.coverQuote}. Recruiting, deploying, and managing
-              disciplined field sales executives, telesales agents, and
-              merchandisers across all six geopolitical zones of Nigeria.
+              {BRAND_INFO.coverQuote}. Outsourcing, recruitment, and consulting
+              support for businesses across all six geopolitical zones of Nigeria.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-2 text-xs font-medium text-slate-300">
@@ -59,7 +48,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/#services" className="hover:text-white transition-colors">
-                  Sales Outsourcing Services
+                  Outsourcing, Recruitment & Consulting
                 </Link>
               </li>
               <li>
