@@ -182,7 +182,7 @@ export function ServicesSection() {
           </div>
         </div>
 
-        {/* Interactive 3D Exploded View of Keyline Stack */}
+        {/* Permanently stacked execution architecture */}
         <ExplodedArchitecture />
 
         {/* Open Connected 7-Stage Workforce Lifecycle Pipeline (No Boxes) */}

@@ -10,18 +10,18 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-5">
             <Link href="/" className="inline-flex items-center gap-3">
-              <span className="relative block h-[58px] w-[250px] overflow-hidden">
+              <span className="relative block h-[68px] w-[250px]">
                 <img
-                  src="/images/logo-header.png"
+                  src="/images/keyline-wordmark-original-light.png"
                   alt={`${BRAND_INFO.name} — ${BRAND_INFO.tagline}`}
-                  className="absolute left-0 top-0 h-auto w-[680px] max-w-none"
+                  className="h-full w-full object-contain object-left"
                 />
               </span>
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300">
               {BRAND_INFO.coverQuote}. Outsourcing, recruitment, and consulting
-              support for businesses across all six geopolitical zones of Nigeria.
+              support across Nigeria.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-2 text-xs font-medium text-slate-300">

@@ -52,10 +52,10 @@ export function KeylineReveal({
 }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y }}
+      initial={{ opacity: 0, y: Math.min(y, 20) }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.65, delay, ease: KEYLINE_EASE }}
+      viewport={{ once: true, amount: 0.2, margin: '0px 0px -8% 0px' }}
+      transition={{ duration: 0.7, delay, ease: KEYLINE_EASE }}
       className={className}
     >
       {children}
@@ -255,7 +255,7 @@ export function StaggerGrid({
     <motion.div
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: 0.18, margin: '0px 0px -6% 0px' }}
       variants={{
         hidden: {},
         visible: {
@@ -281,11 +281,11 @@ export function StaggerItem({
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: 20 },
+        hidden: { opacity: 0, y: 16 },
         visible: {
           opacity: 1,
           y: 0,
-          transition: { duration: 0.55, ease: KEYLINE_EASE },
+          transition: { duration: 0.6, ease: KEYLINE_EASE },
         },
       }}
       className={className}

@@ -59,9 +59,9 @@ export function OperationsAndExpansionSection() {
                 </h2>
               </div>
               <p className="max-w-xl text-sm leading-relaxed text-[#646D7A] sm:text-base">
-                We recruit, deploy, and manage field sales executives, telesales
-                agents, and merchandisers so clients focus on their brand while
-                we focus on selling it.
+                We provide the people, structure, and commercial support that
+                help businesses focus on their brand while we strengthen the
+                operation behind it.
               </p>
             </div>
             <ArchitecturalRule className="mt-6 mb-14" />
@@ -122,8 +122,8 @@ export function OperationsAndExpansionSection() {
               </div>
               <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
                 Every new market taught lessons that shaped how Keyline
-                structures teams, manages distributors, and holds field
-                executives accountable.
+                recruits people, structures teams, advises leaders, and holds
+                execution accountable.
               </p>
             </div>
             <ArchitecturalRule dark className="mt-6 mb-12" />

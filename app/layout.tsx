@@ -14,9 +14,8 @@ export const metadata: Metadata = {
   keywords: [
     'Keyline Growth Partners Limited',
     'Outsourcing Recruitment Consulting Nigeria',
-    'Field Sales Management Nigeria',
-    'Telesales Outsourcing Lagos',
-    'Merchandising & Retail Execution Nigeria',
+    'Commercial Team Recruitment Nigeria',
+    'Business Consulting Nigeria',
     'Sales Process Outsourcing SPO',
     'Sales Advisory Playbooks MSME',
     'Dr. Olumide Owoeye',

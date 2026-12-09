@@ -18,11 +18,11 @@ const NAV_LINKS = [
 
 export function KeylineMark({ compact = false }: { compact?: boolean }) {
   return (
-    <span className="relative block h-[58px] w-[220px] overflow-hidden sm:h-[64px] sm:w-[244px]">
+    <span className="relative block h-[52px] w-[194px] sm:h-[58px] sm:w-[218px]">
       <img
-        src="/images/logo-header.png"
+        src="/images/keyline-wordmark-original.png"
         alt={`${BRAND_INFO.name} — ${BRAND_INFO.tagline}`}
-        className="absolute left-0 top-0 h-auto w-[600px] max-w-none sm:w-[665px]"
+        className="h-full w-full object-contain object-left"
       />
     </span>
   );

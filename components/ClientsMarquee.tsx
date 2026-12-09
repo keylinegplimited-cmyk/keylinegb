@@ -24,8 +24,7 @@ export function ClientsMarquee() {
             </h2>
           </div>
           <p className="max-w-md text-xs sm:text-sm text-[#646D7A]">
-            Managing sales accounts across hundreds of client brands spanning
-            FMCG, agro-allied, fintech agency banking, and consumer goods.
+            Commercial execution for FMCG, agro-allied, fintech, and consumer brands.
           </p>
         </KeylineReveal>
       </div>

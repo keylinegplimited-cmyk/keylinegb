@@ -173,13 +173,11 @@ export function LeadershipAndCtaSection() {
               Ready to Expand Market Share?
             </span>
             <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#121C32] sm:text-4xl">
-              Deploy an auditable sales team across Nigeria in weeks, not{' '}
-              <span className="text-[#001773]">quarters.</span>
+              Build a stronger commercial operation across Nigeria in weeks,{' '}
+              <span className="text-[#001773]">not quarters.</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#646D7A] sm:text-base">
-              Share your product category, target geopolitical zones, and
-              channel goals. Our leadership team will prepare a tailored
-              execution mandate.
+              Tell us what you need to build, launch, or improve.
             </p>
           </div>
 

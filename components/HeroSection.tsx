@@ -109,10 +109,9 @@ export function HeroSection() {
               transition={{ duration: 0.65, delay: 0.16, ease: KEYLINE_EASE }}
               className="mt-6 max-w-2xl text-base leading-relaxed text-[#646D7A] sm:text-lg"
             >
-              Keyline Growth Partners Limited delivers outsourcing, recruitment,
-              and consulting support for businesses across all six geopolitical
-              zones of Nigeria — from building commercial teams to strengthening
-              execution and creating reliable revenue systems.
+              Outsourcing, recruitment, and consulting support for businesses
+              building stronger commercial teams and more reliable revenue across
+              Nigeria.
             </motion.p>
 
             {/* Venom Gooey Primary CTA & Secondary Link */}
