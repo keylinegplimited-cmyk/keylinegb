@@ -10,9 +10,9 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-5">
             <Link href="/" className="inline-flex items-center gap-3">
-              <span className="relative block h-[68px] w-[250px]">
+              <span className="relative block h-[76px] w-[280px] rounded-xl bg-white px-4 py-2 shadow-[0_10px_35px_rgba(0,0,0,0.24)]">
                 <img
-                  src="/images/keyline-wordmark-original-light.png"
+                  src="/images/keyline-wordmark-original.png"
                   alt={`${BRAND_INFO.name} — ${BRAND_INFO.tagline}`}
                   className="h-full w-full object-contain object-left"
                 />
@@ -20,13 +20,13 @@ export function Footer() {
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300">
-              {BRAND_INFO.coverQuote}. Outsourcing, recruitment, and consulting
-              support across Nigeria.
+              {BRAND_INFO.coverQuote}. Strategy, partnership, execution, and
+              growth support across Africa.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-2 text-xs font-medium text-slate-300">
               <ShieldCheck className="h-4 w-4 text-[#F56900]" />
-              <span>Incorporated in Nigeria · CAC RC No. {BRAND_INFO.rcNumber}</span>
+              <span>Incorporated in Nigeria · RC No. {BRAND_INFO.rcNumber}</span>
             </div>
           </div>
 
@@ -48,7 +48,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/#services" className="hover:text-white transition-colors">
-                  Outsourcing, Recruitment & Consulting
+                  Strategy, Partnership, Execution & Growth
                 </Link>
               </li>
               <li>
@@ -82,7 +82,7 @@ export function Footer() {
                     href={`tel:${BRAND_INFO.phoneInternational.replace(/\s+/g, '')}`}
                     className="font-semibold text-white hover:text-[#F56900] transition-colors"
                   >
-                    {BRAND_INFO.phoneDisplay} ({BRAND_INFO.phoneInternational})
+                    {BRAND_INFO.phoneInternational}
                   </a>
                 </div>
               </li>
@@ -106,8 +106,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F56900]" />
                 <span>
-                  All 6 Geopolitical Zones of Nigeria • West Africa Expansion
-                  Corridor
+                  Nigeria origin • Africa expansion corridor
                 </span>
               </li>
             </ul>
@@ -127,7 +126,7 @@ export function Footer() {
             © {new Date().getFullYear()} {BRAND_INFO.name}. All rights reserved.
           </span>
           <span>
-            RC {BRAND_INFO.rcNumber} • Lagos & Ibadan Origins • Nationwide Nigeria
+            RC {BRAND_INFO.rcNumber} • Lagos & Ibadan Origins • Across Africa
           </span>
         </div>
       </div>

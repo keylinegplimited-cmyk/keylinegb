@@ -10,12 +10,12 @@ export const metadata: Metadata = {
     template: '%s | Keyline Growth Partners Limited',
   },
   description:
-    'Keyline Growth Partners Limited provides outsourcing, recruitment, and consulting support across all six geopolitical zones of Nigeria.',
+    'Keyline Growth Partners Limited turns market complexity into sustainable growth through strategy, partnership, execution, and growth support across Africa.',
   keywords: [
     'Keyline Growth Partners Limited',
-    'Outsourcing Recruitment Consulting Nigeria',
-    'Commercial Team Recruitment Nigeria',
-    'Business Consulting Nigeria',
+    'Strategy Partnership Execution Growth Africa',
+    'Commercial Growth Partner Africa',
+    'Market Expansion Strategy Africa',
     'Sales Process Outsourcing SPO',
     'Sales Advisory Playbooks MSME',
     'Dr. Olumide Owoeye',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Keyline Growth Partners Limited | Building Strategic Partnership for Sustainable Growth',
     description:
-      'Outsourcing, recruitment, and consulting support across all six geopolitical zones of Nigeria.',
+      'Strategy, partnerships, and disciplined execution for businesses building sustainable growth across Africa.',
     url: 'https://keylinegroup.com.ng',
     siteName: 'Keyline Growth Partners Limited',
     locale: 'en_NG',

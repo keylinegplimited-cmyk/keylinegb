@@ -13,16 +13,12 @@ import {
   TrendingUp,
   Users,
 } from 'lucide-react';
-import { SERVICES, WORKFORCE_LIFECYCLE } from '@/lib/brand-data';
+import { SERVICES } from '@/lib/brand-data';
 import {
   ArchitecturalRule,
   KEYLINE_EASE,
   KeylineReveal,
-  ScrollFocusReveal,
-  StaggerGrid,
-  StaggerItem,
 } from '@/components/MotionPrimitives';
-import { ExplodedArchitecture } from '@/components/ExplodedArchitecture';
 
 const SERVICE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   'field-sales': Users,
@@ -48,16 +44,16 @@ export function ServicesSection() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
               <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#F56900]">
-                Outsourcing, Recruitment & Consulting
+                Strategy, Partnership, Execution & Growth
               </span>
               <h2 className="mt-1 font-display text-3xl font-light tracking-tight text-[#121C32] sm:text-4xl">
                 OUR <strong className="font-extrabold">SERVICES</strong>
               </h2>
             </div>
             <p className="max-w-xl text-sm leading-relaxed text-[#646D7A] sm:text-base">
-              Integrated outsourcing, recruitment, and consulting built to help
-              corporates and MSMEs build capable teams, strengthen operations,
-              expand distribution, and grow reliable revenue.
+              Integrated services built to help corporates and growth-stage
+              businesses make better decisions, strengthen operations, expand
+              distribution, and grow sustainably.
             </p>
           </div>
           <ArchitecturalRule className="mt-6 mb-12" />
@@ -150,7 +146,7 @@ export function ServicesSection() {
 
                 <div className="mt-8 border-t border-[#E8E1D3] pt-6">
                   <p className="font-display text-xs font-extrabold uppercase tracking-[0.16em] text-[#001773]">
-                    Execution Deliverables
+                    Service Outcomes
                   </p>
                   <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
                     {activeService.deliverables.map((item) => (
@@ -182,51 +178,6 @@ export function ServicesSection() {
           </div>
         </div>
 
-        {/* Permanently stacked execution architecture */}
-        <ExplodedArchitecture />
-
-        {/* Open Connected 7-Stage Workforce Lifecycle Pipeline (No Boxes) */}
-        <ScrollFocusReveal className="mt-24 border-t border-[#E8E1D3] pt-14">
-          <KeylineReveal className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-            <div>
-              <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#F56900]">
-                Included End-to-End Governance
-              </span>
-              <h3 className="mt-1 font-display text-2xl font-extrabold text-[#121C32]">
-                7-Stage Sales Workforce Management Lifecycle
-              </h3>
-            </div>
-            <span className="text-xs font-medium text-[#646D7A]">
-              Zero administrative &amp; HR burden for your internal team
-            </span>
-          </KeylineReveal>
-
-          <div className="relative mt-10">
-            {/* Horizontal animated connecting line on desktop */}
-            <motion.div
-              aria-hidden="true"
-              initial={{ scaleX: 0 }}
-              whileInView={{ scaleX: 1 }}
-              viewport={{ once: true, amount: 0.5 }}
-              transition={{ duration: 0.9, ease: KEYLINE_EASE }}
-              className="pointer-events-none absolute top-5 left-4 right-4 hidden h-[2px] origin-left bg-gradient-to-r from-[#F56900] via-[#001773]/40 to-[#E8E1D3] lg:block"
-            />
-            <StaggerGrid className="relative grid gap-6 sm:grid-cols-2 lg:grid-cols-7">
-              {WORKFORCE_LIFECYCLE.map((stage) => (
-                <StaggerItem key={stage.step}>
-                  <div className="group flex flex-col items-start">
-                    <span className="relative z-10 flex h-10 w-10 items-center justify-center rounded-full border border-[#E8E1D3] bg-[#FAF7F2] font-display text-xs font-extrabold text-[#F56900] transition-colors group-hover:border-[#F56900] group-hover:bg-[#F56900] group-hover:text-white">
-                      {stage.step}
-                    </span>
-                    <p className="mt-3 font-display text-xs font-bold leading-snug text-[#121C32]">
-                      {stage.label}
-                    </p>
-                  </div>
-                </StaggerItem>
-              ))}
-            </StaggerGrid>
-          </div>
-        </ScrollFocusReveal>
       </div>
     </section>
   );

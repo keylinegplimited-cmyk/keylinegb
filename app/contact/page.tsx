@@ -11,7 +11,7 @@ import { ContactFormClient } from '@/components/ContactFormClient';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Partner with Keyline Growth Partners Limited for outsourcing, recruitment, and consulting support across Nigeria.',
+    'Partner with Keyline Growth Partners Limited for strategy, partnership, execution, and growth support across Africa.',
 };
 
 export default function ContactPage() {
@@ -31,9 +31,9 @@ export default function ContactPage() {
             <span className="text-[#F56900]">.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#646D7A]">
-            Whether you need an outsourced team, recruitment support, or
-            practical consulting to strengthen your business, let us help you
-            build a reliable revenue engine.
+            Whether you need a clearer strategy, stronger partnerships, better
+            execution, or support to scale, let us help you build a more
+            reliable growth engine.
           </p>
           <ArchitecturalRule className="mt-7 mb-12" />
         </KeylineReveal>
@@ -104,8 +104,7 @@ export default function ContactPage() {
                     Operational Footprint
                   </span>
                   <span className="mt-0.5 block text-sm font-medium text-[#121C32]">
-                    All {GEOPOLITICAL_ZONES.length} Geopolitical Zones of
-                    Nigeria · West Africa Expansion
+                    Nigeria origin · Growing coverage across Africa
                   </span>
                 </div>
               </div>

@@ -180,7 +180,7 @@ export function OperationsAndExpansionSection() {
                 <span className="text-[#F56900]">Hover or Tap to Expand</span>
               </div>
               <div className="flex h-[460px] flex-col gap-3 sm:h-[430px] sm:flex-row">
-                {FIELD_PROOF_GALLERY.map((item, idx) => {
+                {FIELD_PROOF_GALLERY.slice(0, 4).map((item, idx) => {
                   const isExpanded = activeGalleryIdx === idx;
                   return (
                     <motion.button
@@ -243,6 +243,22 @@ export function OperationsAndExpansionSection() {
                     </motion.button>
                   );
                 })}
+              </div>
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {FIELD_PROOF_GALLERY.slice(4).map((item) => (
+                  <div key={item.src} className="group relative aspect-[4/3] overflow-hidden rounded-2xl">
+                    <Image
+                      src={item.src}
+                      alt={item.caption}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0D1424]/70 to-transparent" />
+                    <span className="absolute bottom-3 left-3 right-3 text-[10px] font-bold uppercase tracking-[0.12em] text-white">
+                      {item.location}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

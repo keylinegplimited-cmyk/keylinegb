@@ -189,7 +189,7 @@ export function AboutAndValuesSection() {
                 <h3 className="mt-1 font-display text-2xl font-light tracking-tight text-[#121C32] sm:text-3xl">
                   OUR <strong className="font-extrabold text-[#F56900]">VISION</strong>
                 </h3>
-                <p className="mt-4 font-display text-lg font-semibold leading-relaxed text-[#121C32]">
+                <p className="mt-4 text-base leading-relaxed text-[#646D7A]">
                   {MISSION_VISION.vision}
                 </p>
               </div>

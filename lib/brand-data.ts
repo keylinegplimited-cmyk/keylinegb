@@ -63,7 +63,7 @@ export const BRAND_INFO = {
   shortName: 'Keyline Growth Partners',
   tagline: 'Strategy, Partnership, Execution, Growth',
   coverQuote: 'Building strategic partnership for sustainable growth',
-  positioning: 'Outsourcing, Recruitment and Consulting',
+  positioning: 'Strategy, Partnership, Execution, Growth',
   foundedYear: 2023,
   rcNumber: '9834133',
   country: 'Nigeria',
@@ -83,24 +83,24 @@ export const HERO_METRICS = [
 
 export const ABOUT_STORY = {
   aboutHeadline:
-    'Turning Fragmented Markets Into Reliable Revenue',
+    'Turning Fragmented Markets Into Reliable Growth',
   aboutCopy:
-    'Keyline Growth Partners Limited is a Nigerian outsourcing, recruitment, and consulting firm helping businesses build reliable revenue and stronger operations. We recruit, deploy, and manage commercial teams, while providing the consulting structure and execution support businesses need to grow. Founded in 2023, Keyline has grown into a nationwide operation spanning all six geopolitical zones of Nigeria, with West Africa next on the horizon.',
+    'Keyline Growth Partners Limited helps ambitious businesses turn market complexity into sustainable growth. We bring together strategy, partnerships, execution, and growth support to build stronger commercial operations across Africa. Founded in 2023, Keyline has grown from a Nigerian origin into a platform built for the continent.',
   aboutDiscipline:
     'At the core of Keyline’s model is daily discipline: our operation is backed by CRM and sales-tracking technology, and guided by our PAID-AI values, becoming a trusted execution partner for corporates and MSMEs alike.',
   storyParagraphs: [
-    'Since its founding in 2023, Keyline Growth Partners Limited has grown into a trusted outsourcing, recruitment, and consulting partner for businesses across Nigeria, supporting client brands spanning FMCG, agro-allied, and consumer goods sectors.',
+    'Since its founding in 2023, Keyline Growth Partners Limited has grown into a trusted growth partner for businesses across Africa, supporting client brands spanning FMCG, agro-allied, fintech, and consumer goods sectors.',
     'What began as a small team managing a handful of field accounts has scaled into a nationwide operation driven by a simple conviction: that disciplined execution on the ground, not just strategy on paper, is what actually grows a brand’s market share.',
-    'Keyline’s defining strength has been its partnership with distributors and ability to recruit, deploy, and manage field sales executives across all six geopolitical zones of Nigeria, combined with a rigorous daily accountability system for cash, stock, and performance.',
-    'Today, Keyline stands as proof that with the right people, the right discipline, and the right structure, an outsourcing, recruitment, and consulting partner can help a business turn fragmented markets into reliable revenue.',
+    'Keyline’s defining strength has been its ability to connect strategic intent with trusted partnerships, capable teams, and rigorous daily accountability across complex markets.',
+    'Today, Keyline stands as proof that with the right people, partnerships, discipline, and structure, a growth partner can help a business turn market complexity into sustainable growth.',
   ],
 } as const;
 
 export const MISSION_VISION = {
   mission:
-    'We deliver disciplined outsourcing, recruitment, and consulting solutions that help our clients build capable teams, expand into new markets, strengthen operations, and grow revenue without unnecessary cost or risk.',
+    'We help clients make better market decisions, build capable teams and partnerships, strengthen operations, and grow revenue without unnecessary cost or risk.',
   vision:
-    "To be the most trusted outsourcing, recruitment, and consulting partner for growing businesses across Africa's fragmented markets.",
+    "To be the most trusted growth partner for businesses navigating Africa's fragmented markets.",
 } as const;
 
 export const PAID_AI_VALUES: PaidValue[] = [
@@ -186,7 +186,7 @@ export const OPERATION_PILLARS: OperationPillar[] = [
   {
     id: 'execution',
     number: '05',
-    title: 'Full-Spectrum Sales Execution',
+    title: 'Full-Spectrum Business Execution',
     summary:
       'Coordinated coverage spanning van sales, open-market trade, telephone re-orders, and point-of-sale merchandising.',
   },
@@ -202,14 +202,14 @@ export const OPERATION_PILLARS: OperationPillar[] = [
 export const SERVICES: ServiceOffering[] = [
   {
     id: 'field-sales',
-    title: 'Field Sales Outsourcing',
+    title: 'Field Market Execution',
     shortTitle: 'Field Sales',
     category: 'Ground Execution',
     metric: '6/6 Geopolitical Zones',
     summary:
       'We recruit, deploy, and supervise dedicated field sales executives who penetrate open markets, distributor hubs, and retail outlets on your behalf.',
     deliverables: [
-      'Territory & route-to-market coverage across all 6 Nigerian geopolitical zones',
+      'Territory & route-to-market coverage across complex African markets',
       'Van sales and retailer-to-retailer market expansion',
       'Daily outlet call tracking, cash reconciliation & stock audits',
       'Distributor relationship management & order fulfillment',
@@ -217,7 +217,7 @@ export const SERVICES: ServiceOffering[] = [
   },
   {
     id: 'telesales',
-    title: 'Telesales Outsourcing',
+    title: 'Remote Market Conversion',
     shortTitle: 'Telesales',
     category: 'Remote Conversion',
     metric: 'High-Frequency Re-orders',
@@ -232,7 +232,7 @@ export const SERVICES: ServiceOffering[] = [
   },
   {
     id: 'spo',
-    title: 'Sales Process Outsourcing (SPO)',
+    title: 'Commercial Workforce Management',
     shortTitle: 'Sales Process (SPO)',
     category: 'End-to-End Workforce',
     metric: '7-Stage Governance',
@@ -247,7 +247,7 @@ export const SERVICES: ServiceOffering[] = [
   },
   {
     id: 'merchandising',
-    title: 'Merchandising & Retail Execution Outsourcing',
+    title: 'Merchandising & Retail Presence',
     shortTitle: 'Merchandising',
     category: 'In-Store Visibility',
     metric: 'Shelf & Brand Presence',
@@ -277,16 +277,6 @@ export const SERVICES: ServiceOffering[] = [
   },
 ];
 
-export const WORKFORCE_LIFECYCLE = [
-  { step: '01', label: 'Sales Recruitment & Replacement' },
-  { step: '02', label: 'Background Verification' },
-  { step: '03', label: 'Employee Onboarding' },
-  { step: '04', label: 'Commercial & Product Training' },
-  { step: '05', label: 'Field & Telesales Management' },
-  { step: '06', label: 'Payroll Administration' },
-  { step: '07', label: 'Sales Performance Management' },
-] as const;
-
 export const EXPANSION_TIMELINE: ExpansionStage[] = [
   {
     phase: 'Phase 01 · Foundation',
@@ -307,7 +297,7 @@ export const EXPANSION_TIMELINE: ExpansionStage[] = [
     location: 'All 6 Geopolitical Zones',
     title: 'CRM Telemetry & Full-Spectrum SPO',
     summary:
-      'Expanded into telesales, merchandising, and structured playbooks, replacing pen and paper with real-time CRM tracking across Nigeria.',
+      'Expanded into telesales, merchandising, and structured playbooks, replacing pen and paper with real-time CRM tracking across Africa.',
   },
   {
     phase: 'Phase 04 · Horizon',
@@ -380,7 +370,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     id: 'olumide',
     name: 'Dr. Olumide Owoeye',
     role: 'Managing Partner',
-    subtitle: 'Ph.D. Economics · Commercial Strategy & Sales Outsourcing',
+    subtitle: 'Ph.D. Economics · Commercial Strategy & Growth',
     bio: 'A seasoned sales expert and Commercial Strategy professional with a Ph.D. in Economics and extensive experience in business development, sales strategy, client acquisition, strategic partnerships, and workforce solutions. Skilled in stakeholder engagement, market development, solution selling, proposal development, and pipeline management.',
     markets: ['Nigeria', 'Ghana', 'Liberia', 'Kenya', 'Netherlands'],
     image: '/team/olumide.jpg',
@@ -465,7 +455,7 @@ export const FIELD_PROOF_GALLERY = [
   {
     src: '/images/86f721ff-fda5-41ec-bcbf-571fc0a6bb56.JPG',
     caption: 'Field Activation & Retail Outreach Team',
-    location: 'Nigeria Open-Market Operations',
+    location: 'Open-Market Operations Across Africa',
   },
   {
     src: '/images/1686667a-3274-473f-9bc3-53c7a39aa275.JPG',
@@ -481,5 +471,25 @@ export const FIELD_PROOF_GALLERY = [
     src: '/team/ca784460-affc-4c3c-aad8-605d5dbf00f6.JPG',
     caption: 'Cross-Border Commercial Partnership Engagement',
     location: 'International Stakeholder Forum',
+  },
+  {
+    src: '/images/94245382-a56d-4952-8388-041ebaf2fd33.JPG',
+    caption: 'Commercial Team Collaboration & Planning',
+    location: 'Strategy In Practice',
+  },
+  {
+    src: '/images/4f6a20d7-9854-4c28-b57a-65117e48a2d4.JPG',
+    caption: 'Retail Visibility & Brand Activation',
+    location: 'Market Presence',
+  },
+  {
+    src: '/images/0ec8a091-8f88-45bd-9fba-2a27a74838e6.JPG',
+    caption: 'Partner Engagement On The Ground',
+    location: 'Trusted Partnerships',
+  },
+  {
+    src: '/images/e33c8d87-f24a-4d9d-9c0a-24454b14bda9.JPG',
+    caption: 'Teams Turning Plans Into Progress',
+    location: 'Execution Across Africa',
   },
 ] as const;
