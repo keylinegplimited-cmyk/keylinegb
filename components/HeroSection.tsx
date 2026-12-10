@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   motion,
   useMotionValue,
@@ -183,7 +184,15 @@ export function HeroSection() {
                   <div className="absolute right-0 top-5 h-40 w-16 rounded-r-[22px] border border-white/15 bg-[#102653] [transform:rotateY(90deg)_translateZ(20px)]" />
                   <div className="absolute left-1/2 top-0 h-56 w-px origin-bottom bg-gradient-to-t from-[#F56900] via-white/80 to-transparent shadow-[0_0_16px_#F56900] [transform:rotateZ(31deg)_translateX(20px)]" />
                   <div className="absolute inset-5 flex items-center justify-center text-center text-white [transform:translateZ(36px)]">
-                    <span className="font-display text-5xl font-extrabold tracking-[-0.08em]">K</span>
+                    <div className="relative h-20 w-20 overflow-hidden rounded-xl border border-white/20 shadow-[0_8px_24px_rgba(0,0,0,.18)]">
+                      <Image
+                        src="/images/keyline_logo.png"
+                        alt="Keyline Growth Partners logo"
+                        width={1500}
+                        height={650}
+                        className="absolute left-[-64px] top-[-26px] max-w-none h-auto w-[480px]"
+                      />
+                    </div>
                   </div>
                   <div className="absolute -bottom-8 left-1/2 h-8 w-40 -translate-x-1/2 rounded-[50%] bg-[#F56900]/25 blur-xl" />
                 </motion.div>
