@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   AnimatePresence,
   motion,
@@ -17,6 +18,7 @@ import {
   BRAND_INFO,
   GEOPOLITICAL_ZONES,
   HERO_METRICS,
+  FIELD_PROOF_GALLERY,
 } from '@/lib/brand-data';
 import {
   AnimatedCounter,
@@ -70,23 +72,11 @@ export function HeroSection() {
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Open Editorial Typography, Venom Button & Stat Strip */}
           <div className="lg:col-span-7">
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: KEYLINE_EASE }}
-              className="inline-flex items-center gap-3"
-            >
-              <span className="h-[2px] w-7 bg-[#F56900]" />
-              <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#001773]">
-                {BRAND_INFO.tagline}
-              </span>
-            </motion.div>
-
             <motion.h1
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.08, ease: KEYLINE_EASE }}
-              className="mt-6 font-display text-[42px] font-extrabold leading-[1.03] tracking-[-0.038em] text-[#121C32] sm:text-[56px] xl:text-[64px]"
+              className="font-display text-[42px] font-extrabold leading-[1.03] tracking-[-0.038em] text-[#121C32] sm:text-[56px] xl:text-[64px]"
             >
               Turning Fragmented Markets Into{' '}
               <span className="relative inline-block text-[#F56900]">
@@ -110,20 +100,6 @@ export function HeroSection() {
               Strategy, partnerships, and disciplined execution for businesses
               building stronger operations and more reliable growth across Africa.
             </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: KEYLINE_EASE }}
-              className="mt-7 grid max-w-xl grid-cols-2 gap-x-6 gap-y-3 border-y border-[#E8E1D3] py-4 sm:grid-cols-4 sm:gap-x-4"
-            >
-              {['Strategy', 'Partnership', 'Execution', 'Growth'].map((pillar, index) => (
-                <div key={pillar} className="flex items-center gap-2">
-                  <span className="font-display text-[10px] font-extrabold text-[#F56900]">0{index + 1}</span>
-                  <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#001773]">{pillar}</span>
-                </div>
-              ))}
-            </motion.div>
 
             {/* Venom Gooey Primary CTA & Secondary Link */}
             <motion.div
@@ -169,7 +145,7 @@ export function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Smart 3D growth system: the four disciplines orbit a shared outcome. */}
+          {/* 3D growth intelligence core: a living system of signals, orbitals, and outcomes. */}
           <motion.div
             ref={cardRef}
             onPointerMove={handleCardPointerMove}
@@ -178,41 +154,82 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.94, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.18, ease: KEYLINE_EASE }}
-            className="relative min-h-[440px] overflow-hidden rounded-[32px] border border-[#E8E1D3] bg-[#121C32] p-6 shadow-[0_28px_80px_-30px_rgba(0,23,115,0.55)] lg:col-span-5"
+            className="group relative min-h-[500px] overflow-hidden rounded-[32px] border border-[#E8E1D3] bg-[#0A1228] p-6 shadow-[0_28px_80px_-30px_rgba(0,23,115,0.55)] lg:col-span-5"
           >
             <div className="absolute inset-0 bg-keyline-grid-dark opacity-40" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(245,105,0,0.2),transparent_27%),radial-gradient(circle_at_20%_90%,rgba(0,52,190,0.35),transparent_35%)]" />
             <motion.div
               aria-hidden="true"
               animate={{ rotate: 360 }}
               transition={{ duration: 32, repeat: Infinity, ease: 'linear' }}
-              className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#F56900]/30 border-dashed"
+              className="absolute left-1/2 top-[46%] h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#F56900]/35 border-dashed [transform-style:preserve-3d]"
             />
             <motion.div
               aria-hidden="true"
               animate={{ rotate: -360 }}
               transition={{ duration: 24, repeat: Infinity, ease: 'linear' }}
-              className="absolute left-1/2 top-1/2 h-52 w-52 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/15"
+              className="absolute left-1/2 top-[46%] h-60 w-60 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/20 [transform:rotateX(68deg)]"
             />
-            <div className="relative flex h-full min-h-[388px] items-center justify-center">
-              <div className="absolute left-1/2 top-1/2 z-10 flex h-32 w-32 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full bg-[#F56900] text-center text-white shadow-[0_0_60px_rgba(245,105,0,0.35)]">
-                <span className="font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/75">Outcome</span>
-                <span className="mt-1 font-display text-lg font-extrabold leading-none">Reliable<br />Growth</span>
-              </div>
-              {[
-                ['Strategy', 'top-5 left-1/2 -translate-x-1/2'],
-                ['Partnership', 'right-2 top-1/2 -translate-y-1/2'],
-                ['Execution', 'bottom-5 left-1/2 -translate-x-1/2'],
-                ['Growth', 'left-2 top-1/2 -translate-y-1/2'],
-              ].map(([label, position]) => (
+            <motion.div
+              aria-hidden="true"
+              animate={{ rotate: 360 }}
+              transition={{ duration: 18, repeat: Infinity, ease: 'linear' }}
+              className="absolute left-1/2 top-[46%] h-44 w-72 -translate-x-1/2 -translate-y-1/2 rounded-[50%] border border-[#F56900]/40 [transform:rotateX(70deg)]"
+            />
+            <div className="relative flex h-full min-h-[448px] items-center justify-center [perspective:1000px]">
+              <motion.div
+                aria-hidden="true"
+                animate={{ rotateY: [0, 360], rotateX: [10, -10, 10], y: [0, -8, 0] }}
+                transition={{ rotateY: { duration: 18, repeat: Infinity, ease: 'linear' }, rotateX: { duration: 6, repeat: Infinity, ease: 'easeInOut' }, y: { duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
+                style={{ transformStyle: 'preserve-3d' }}
+                className="absolute left-1/2 top-[46%] z-10 h-36 w-36 -translate-x-1/2 -translate-y-1/2 rounded-[38%] bg-gradient-to-br from-[#FF9A52] via-[#F56900] to-[#9A2F00] shadow-[0_0_70px_rgba(245,105,0,0.5)]"
+              >
+                <div className="absolute inset-3 rounded-[35%] border border-white/30 bg-white/10 backdrop-blur-sm" />
+                <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
+                  <span className="font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/75">Outcome</span>
+                  <span className="mt-1 font-display text-lg font-extrabold leading-none">Reliable<br />Growth</span>
+                </div>
+              </motion.div>
+              {[['Signal', 'top-10 left-3', 'rotate-[-8deg]'], ['Reach', 'right-0 top-28', 'rotate-[7deg]'], ['Velocity', 'bottom-20 right-5', 'rotate-[-5deg]'], ['Impact', 'bottom-16 left-0', 'rotate-[6deg]']].map(([label, position, tilt], index) => (
                 <motion.div
                   key={label}
-                  animate={{ y: [0, -5, 0] }}
-                  transition={{ duration: 3.2, repeat: Infinity, delay: label.length * 0.08, ease: 'easeInOut' }}
-                  className={`absolute ${position} z-20 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-bold text-white backdrop-blur-md`}
+                  animate={{ y: [0, index % 2 ? -7 : 7, 0], rotate: [0, index % 2 ? 2 : -2, 0] }}
+                  transition={{ duration: 4 + index * 0.4, repeat: Infinity, ease: 'easeInOut', delay: index * 0.22 }}
+                  className={`absolute ${position} ${tilt} z-20 rounded-2xl border border-white/20 bg-white/[0.09] px-3.5 py-3 text-[10px] font-bold uppercase tracking-[0.12em] text-white shadow-[0_15px_35px_rgba(0,0,0,0.22)] backdrop-blur-xl`}
                 >
+                  <span className="mb-1 block h-1.5 w-1.5 rounded-full bg-[#F56900] shadow-[0_0_10px_#F56900]" />
                   {label}
                 </motion.div>
               ))}
+              {[0, 1, 2, 3, 4, 5].map((node) => (
+                <motion.span
+                  key={node}
+                  animate={{ opacity: [0.25, 1, 0.25], scale: [0.8, 1.25, 0.8] }}
+                  transition={{ duration: 2.2, repeat: Infinity, delay: node * 0.3, ease: 'easeInOut' }}
+                  className={`absolute z-20 h-1.5 w-1.5 rounded-full bg-[#F56900] shadow-[0_0_14px_#F56900] ${['left-[22%] top-[29%]', 'right-[18%] top-[40%]', 'right-[23%] bottom-[28%]', 'left-[18%] bottom-[34%]', 'left-[38%] top-[16%]', 'right-[38%] bottom-[15%]'][node]}`}
+                />
+              ))}
+              <motion.div
+                initial={{ opacity: 0, x: 18, y: -12 }}
+                animate={{ opacity: 1, x: 0, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.65, ease: KEYLINE_EASE }}
+                className="absolute right-5 top-5 z-30 h-24 w-20 rotate-[7deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
+              >
+                <Image src={FIELD_PROOF_GALLERY[1].src} alt="Keyline trade channel execution" fill className="object-cover opacity-90" sizes="80px" />
+                <span className="absolute bottom-2 left-2 right-2 text-[8px] font-bold uppercase tracking-[0.14em] text-white drop-shadow">Trade</span>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, x: -18, y: 12 }}
+                animate={{ opacity: 1, x: 0, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.8, ease: KEYLINE_EASE }}
+                className="absolute bottom-14 left-5 z-30 h-20 w-28 -rotate-[6deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
+              >
+                <Image src={FIELD_PROOF_GALLERY[4].src} alt="Keyline commercial planning team" fill className="object-cover opacity-90" sizes="112px" />
+                <span className="absolute bottom-2 left-2 right-2 text-[8px] font-bold uppercase tracking-[0.14em] text-white drop-shadow">People</span>
+              </motion.div>
+              {[
+                ['01', 'top-1/2 left-3'], ['02', 'top-1/2 right-3']
+              ].map(([label, position]) => <span key={label} className={`absolute ${position} z-20 font-display text-[10px] font-bold tracking-[0.2em] text-white/35`}>{label}</span>)}
               <div className="absolute inset-x-12 top-1/2 h-px bg-gradient-to-r from-transparent via-[#F56900]/60 to-transparent" />
               <div className="absolute inset-y-12 left-1/2 w-px bg-gradient-to-b from-transparent via-[#F56900]/60 to-transparent" />
             </div>

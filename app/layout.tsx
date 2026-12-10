@@ -6,14 +6,14 @@ import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Keyline Growth Partners Limited | Strategy, Partnership, Execution, Growth',
+    default: 'Keyline Growth Partners Limited | Commercial Growth Partners',
     template: '%s | Keyline Growth Partners Limited',
   },
   description:
     'Keyline Growth Partners Limited turns market complexity into sustainable growth through strategy, partnership, execution, and growth support across Africa.',
   keywords: [
     'Keyline Growth Partners Limited',
-    'Strategy Partnership Execution Growth Africa',
+    'Commercial Growth Partners Africa',
     'Commercial Growth Partner Africa',
     'Market Expansion Strategy Africa',
     'Sales Process Outsourcing SPO',

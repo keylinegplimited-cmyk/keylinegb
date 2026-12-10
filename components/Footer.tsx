@@ -1,14 +1,30 @@
+ 'use client';
+
 import Link from 'next/link';
+import { motion } from 'framer-motion';
 import { ArrowUpRight, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { BRAND_INFO } from '@/lib/brand-data';
 
 export function Footer() {
   return (
-    <footer className="bg-[#0D1424] text-white border-t border-white/10">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-[#0D1424] text-white">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-[430px] w-[430px] rounded-full border border-[#F56900]/15">
+        <motion.div
+          animate={{ rotate: 360 }}
+          transition={{ duration: 28, repeat: Infinity, ease: 'linear' }}
+          className="absolute inset-8 rounded-full border border-dashed border-white/10"
+        />
+        <motion.div
+          animate={{ scale: [1, 1.08, 1], opacity: [0.15, 0.3, 0.15] }}
+          transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute right-20 top-20 h-28 w-28 rounded-full bg-[#F56900]/20 blur-3xl"
+        />
+      </div>
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 -left-32 h-[420px] w-[420px] rounded-full bg-[#001773]/30 blur-3xl" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8 pt-16 pb-10">
-        <div className="grid gap-12 lg:grid-cols-12">
+        <div className="relative grid gap-12 lg:grid-cols-12">
           {/* Brand Column */}
-          <div className="lg:col-span-5">
+          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: 0.2 }} transition={{ duration: 0.8 }} className="lg:col-span-5">
             <Link href="/" className="inline-flex items-center gap-3">
               <span className="relative block h-[76px] w-[280px] rounded-xl bg-white px-4 py-2 shadow-[0_10px_35px_rgba(0,0,0,0.24)]">
                 <img
@@ -20,18 +36,17 @@ export function Footer() {
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300">
-              {BRAND_INFO.coverQuote}. Strategy, partnership, execution, and
-              growth support across Africa.
+              {BRAND_INFO.coverQuote}. Commercial growth support across Africa.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-2 text-xs font-medium text-slate-300">
               <ShieldCheck className="h-4 w-4 text-[#F56900]" />
               <span>Incorporated in Nigeria · RC No. {BRAND_INFO.rcNumber}</span>
             </div>
-          </div>
+          </motion.div>
 
           {/* Navigation Column */}
-          <div className="lg:col-span-3">
+          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: 0.2 }} transition={{ duration: 0.8, delay: 0.1 }} className="lg:col-span-3">
             <h3 className="font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F56900]">
               Navigation
             </h3>
@@ -48,7 +63,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/#services" className="hover:text-white transition-colors">
-                  Strategy, Partnership, Execution & Growth
+                  Commercial Growth Systems
                 </Link>
               </li>
               <li>
@@ -67,10 +82,10 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </motion.div>
 
           {/* Contact Column */}
-          <div className="lg:col-span-4">
+          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: 0.2 }} transition={{ duration: 0.8, delay: 0.18 }} className="lg:col-span-4">
             <h3 className="font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F56900]">
               Direct Contact
             </h3>
@@ -118,7 +133,7 @@ export function Footer() {
               <span>Send Commercial Inquiry</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
-          </div>
+          </motion.div>
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-7 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
