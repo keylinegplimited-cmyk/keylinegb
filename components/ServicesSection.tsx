@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowUpRight,
@@ -13,7 +14,7 @@ import {
   TrendingUp,
   Users,
 } from 'lucide-react';
-import { SERVICES } from '@/lib/brand-data';
+import { FIELD_PROOF_GALLERY, SERVICES } from '@/lib/brand-data';
 import {
   ArchitecturalRule,
   KEYLINE_EASE,
@@ -26,6 +27,14 @@ const SERVICE_ICONS: Record<string, React.ComponentType<{ className?: string }>>
   spo: Briefcase,
   merchandising: Target,
   advisory: TrendingUp,
+};
+
+const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
+  'field-sales': { src: FIELD_PROOF_GALLERY[0].src, alt: 'Keyline field activation team working in market' },
+  telesales: { src: FIELD_PROOF_GALLERY[4].src, alt: 'Keyline commercial team planning and collaborating' },
+  spo: { src: FIELD_PROOF_GALLERY[1].src, alt: 'Keyline trade channel delivery and distribution' },
+  merchandising: { src: FIELD_PROOF_GALLERY[5].src, alt: 'Keyline retail visibility and brand activation' },
+  advisory: { src: FIELD_PROOF_GALLERY[3].src, alt: 'Keyline partnership engagement' },
 };
 
 export function ServicesSection() {
@@ -126,6 +135,17 @@ export function ServicesSection() {
                 exit={{ opacity: 0, x: -14 }}
                 transition={{ duration: 0.3, ease: KEYLINE_EASE }}
               >
+                <div className="image-sheen relative mb-8 h-48 overflow-hidden rounded-[26px] bg-[#001773] sm:h-60">
+                  <Image
+                    src={SERVICE_IMAGES[activeService.id].src}
+                    alt={SERVICE_IMAGES[activeService.id].alt}
+                    fill
+                    className="object-cover transition-transform duration-700 hover:scale-105"
+                    sizes="(min-width: 1024px) 52vw, 100vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0D1424]/70 via-transparent to-transparent" />
+                  <span className="absolute bottom-4 left-5 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-white">Proof in practice</span>
+                </div>
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="inline-flex items-center gap-2 rounded-full bg-[#FFF8F2] px-3.5 py-1 text-xs font-bold text-[#F56900]">
                     <ActiveIcon className="h-3.5 w-3.5" />

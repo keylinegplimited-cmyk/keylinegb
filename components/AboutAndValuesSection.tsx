@@ -1,10 +1,12 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Lightbulb, ShieldCheck, Target } from 'lucide-react';
 import {
   ABOUT_STORY,
+  FIELD_PROOF_GALLERY,
   MISSION_VISION,
   PAID_AI_VALUES,
 } from '@/lib/brand-data';
@@ -152,6 +154,21 @@ export function AboutAndValuesSection() {
             </ScrollParallax>
           </KeylineReveal>
         </div>
+
+        <KeylineReveal delay={0.08} className="mt-20">
+          <div className="grid grid-cols-12 gap-3 sm:gap-5">
+            {FIELD_PROOF_GALLERY.slice(4, 7).map((item, index) => (
+              <div key={item.src} className={`image-sheen relative overflow-hidden rounded-[24px] ${index === 1 ? 'col-span-6 aspect-[1.35/1] sm:col-span-5 sm:aspect-[1.55/1]' : 'col-span-3 aspect-[.8/1] sm:col-span-3 sm:aspect-[.9/1]'}`}>
+                <Image src={item.src} alt={item.caption} fill className="object-cover transition-transform duration-700 hover:scale-105" sizes="(min-width: 640px) 25vw, 33vw" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0D1424]/65 to-transparent" />
+                <span className="absolute bottom-3 left-3 right-3 text-[9px] font-bold uppercase tracking-[0.14em] text-white sm:bottom-4 sm:left-4">{item.location}</span>
+              </div>
+            ))}
+            <div className="col-span-3 hidden items-end border-l border-[#E8E1D3] pl-5 sm:flex sm:col-span-1">
+              <span className="mb-1 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#F56900] [writing-mode:vertical-rl]">A closer look at the work</span>
+            </div>
+          </div>
+        </KeylineReveal>
 
         {/* Open Editorial Mission & Vision (No Heavy Rectangular Boxes) */}
         <div

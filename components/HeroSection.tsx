@@ -145,7 +145,7 @@ export function HeroSection() {
             </motion.div>
           </div>
 
-          {/* 3D growth intelligence core: a living system of signals, orbitals, and outcomes. */}
+          {/* 3D growth intelligence core: the hero's own branded growth engine. */}
           <motion.div
             ref={cardRef}
             onPointerMove={handleCardPointerMove}
@@ -154,7 +154,7 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.94, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.18, ease: KEYLINE_EASE }}
-            className="group relative min-h-[500px] overflow-hidden rounded-[32px] border border-[#E8E1D3] bg-[#0A1228] p-6 shadow-[0_28px_80px_-30px_rgba(0,23,115,0.55)] lg:col-span-5"
+            className="group relative min-h-[560px] overflow-hidden rounded-[32px] border border-[#E8E1D3] bg-[#0A1228] p-6 shadow-[0_28px_80px_-30px_rgba(0,23,115,0.55)] lg:col-span-5"
           >
             <div className="absolute inset-0 bg-keyline-grid-dark opacity-40" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(245,105,0,0.2),transparent_27%),radial-gradient(circle_at_20%_90%,rgba(0,52,190,0.35),transparent_35%)]" />
@@ -176,18 +176,26 @@ export function HeroSection() {
               transition={{ duration: 18, repeat: Infinity, ease: 'linear' }}
               className="absolute left-1/2 top-[46%] h-44 w-72 -translate-x-1/2 -translate-y-1/2 rounded-[50%] border border-[#F56900]/40 [transform:rotateX(70deg)]"
             />
-            <div className="relative flex h-full min-h-[448px] items-center justify-center [perspective:1000px]">
+            <div className="relative flex h-full min-h-[500px] items-center justify-center [perspective:1000px]">
+              <div className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 rounded-[42%] border border-[#F56900]/20 bg-[#F56900]/[0.03] shadow-[inset_0_0_80px_rgba(245,105,0,.06)] [transform:rotateX(62deg)_rotateZ(18deg)]" />
+              <motion.div
+                aria-hidden="true"
+                animate={{ rotate: [0, 360] }}
+                transition={{ duration: 28, repeat: Infinity, ease: 'linear' }}
+                className="absolute left-1/2 top-[46%] h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-[34%] border border-dashed border-white/15 [transform:rotateX(64deg)_rotateZ(-15deg)]"
+              />
               <motion.div
                 aria-hidden="true"
                 animate={{ rotateY: [0, 360], rotateX: [10, -10, 10], y: [0, -8, 0] }}
                 transition={{ rotateY: { duration: 18, repeat: Infinity, ease: 'linear' }, rotateX: { duration: 6, repeat: Infinity, ease: 'easeInOut' }, y: { duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
                 style={{ transformStyle: 'preserve-3d' }}
-                className="absolute left-1/2 top-[46%] z-10 h-36 w-36 -translate-x-1/2 -translate-y-1/2 rounded-[38%] bg-gradient-to-br from-[#FF9A52] via-[#F56900] to-[#9A2F00] shadow-[0_0_70px_rgba(245,105,0,0.5)]"
+                className="hero-growth-core absolute left-1/2 top-[46%] z-10 h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-[38%] bg-gradient-to-br from-[#FFB06F] via-[#F56900] to-[#8C2700] shadow-[0_0_90px_rgba(245,105,0,0.55)]"
               >
                 <div className="absolute inset-3 rounded-[35%] border border-white/30 bg-white/10 backdrop-blur-sm" />
+                <div className="absolute inset-0 rounded-[38%] border-2 border-white/10 [transform:translateZ(20px)]" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
-                  <span className="font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/75">Outcome</span>
-                  <span className="mt-1 font-display text-lg font-extrabold leading-none">Reliable<br />Growth</span>
+                  <span className="font-display text-[9px] font-extrabold uppercase tracking-[0.18em] text-white/75">Keyline core</span>
+                  <span className="mt-2 font-display text-xl font-extrabold leading-none">Market<br />Momentum</span>
                 </div>
               </motion.div>
               {[['Signal', 'top-10 left-3', 'rotate-[-8deg]'], ['Reach', 'right-0 top-28', 'rotate-[7deg]'], ['Velocity', 'bottom-20 right-5', 'rotate-[-5deg]'], ['Impact', 'bottom-16 left-0', 'rotate-[6deg]']].map(([label, position, tilt], index) => (
@@ -213,7 +221,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, x: 18, y: -12 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.65, ease: KEYLINE_EASE }}
-                className="absolute right-5 top-5 z-30 h-24 w-20 rotate-[7deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
+                className="image-sheen absolute right-5 top-5 z-30 h-24 w-20 rotate-[7deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
               >
                 <Image src={FIELD_PROOF_GALLERY[1].src} alt="Keyline trade channel execution" fill className="object-cover opacity-90" sizes="80px" />
                 <span className="absolute bottom-2 left-2 right-2 text-[8px] font-bold uppercase tracking-[0.14em] text-white drop-shadow">Trade</span>
@@ -222,7 +230,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, x: -18, y: 12 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.8, ease: KEYLINE_EASE }}
-                className="absolute bottom-14 left-5 z-30 h-20 w-28 -rotate-[6deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
+                className="image-sheen absolute bottom-14 left-5 z-30 h-20 w-28 -rotate-[6deg] overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1.5 shadow-2xl backdrop-blur-md"
               >
                 <Image src={FIELD_PROOF_GALLERY[4].src} alt="Keyline commercial planning team" fill className="object-cover opacity-90" sizes="112px" />
                 <span className="absolute bottom-2 left-2 right-2 text-[8px] font-bold uppercase tracking-[0.14em] text-white drop-shadow">People</span>

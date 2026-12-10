@@ -47,6 +47,8 @@ body {
 
 .depth-shadow { box-shadow: 0 34px 90px -42px rgba(0, 23, 115, .55), 0 14px 28px -20px rgba(18, 28, 50, .28); }
 
+.hero-growth-core { transform-style: preserve-3d; }
+
 a {
   color: inherit;
   -webkit-tap-highlight-color: transparent;
