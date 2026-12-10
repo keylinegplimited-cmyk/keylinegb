@@ -165,11 +165,11 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.94, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.18, ease: KEYLINE_EASE }}
-            className="group relative min-h-[560px] overflow-hidden rounded-[32px] border border-[#E8E1D3] bg-[#0A1228] p-6 shadow-[0_28px_80px_-30px_rgba(0,23,115,0.55)] lg:col-span-5"
+            className="group relative min-h-[560px] lg:col-span-5"
           >
-            <div className="absolute inset-0 bg-keyline-grid-dark opacity-30" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_38%,rgba(245,105,0,0.18),transparent_30%),linear-gradient(145deg,#0A1228,#111D3A)]" />
-            <div className="relative flex h-full min-h-[500px] flex-col justify-between [perspective:1200px]">
+            <div className="pointer-events-none absolute left-1/2 top-1/2 h-[460px] w-[460px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#F56900]/[0.07] blur-3xl" />
+            <div className="pointer-events-none absolute left-1/2 top-1/2 h-[390px] w-[390px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#001773]/10 [transform:rotateX(68deg)]" />
+            <div className="relative flex h-full min-h-[500px] items-center justify-center [perspective:1200px]">
               <div className="relative flex flex-1 items-center justify-center">
                 <motion.div
                   aria-hidden="true"
