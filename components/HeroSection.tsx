@@ -87,6 +87,20 @@ export function HeroSection() {
               <span className="text-[#001773]">.</span>
             </motion.h1>
 
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.14, ease: KEYLINE_EASE }}
+              className="mt-6 grid max-w-xl grid-cols-2 gap-x-6 gap-y-3 border-y border-[#E8E1D3] py-4 sm:grid-cols-4 sm:gap-x-4"
+            >
+              {['Strategy', 'Partnership', 'Execution', 'Growth'].map((pillar, index) => (
+                <div key={pillar} className="flex items-center gap-2">
+                  <span className="font-display text-[10px] font-extrabold text-[#F56900]">0{index + 1}</span>
+                  <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#001773]">{pillar}</span>
+                </div>
+              ))}
+            </motion.div>
+
             <motion.p
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -155,11 +169,6 @@ export function HeroSection() {
             <div className="absolute inset-0 bg-keyline-grid-dark opacity-30" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_38%,rgba(245,105,0,0.18),transparent_30%),linear-gradient(145deg,#0A1228,#111D3A)]" />
             <div className="relative flex h-full min-h-[500px] flex-col justify-between [perspective:1200px]">
-              <div className="flex items-start justify-between text-[10px] font-bold uppercase tracking-[0.18em] text-white/45">
-                <span>KEYLINE / 01</span>
-                <span>Growth architecture</span>
-              </div>
-
               <div className="relative flex flex-1 items-center justify-center">
                 <motion.div
                   aria-hidden="true"
@@ -182,16 +191,6 @@ export function HeroSection() {
                 <div className="absolute left-1/2 top-1/2 h-80 w-52 -translate-x-1/2 -translate-y-1/2 rounded-[50%] border border-white/10 [transform:rotateY(70deg)]" />
               </div>
 
-              <div className="grid grid-cols-2 gap-4 border-t border-white/10 pt-4 text-white">
-                <div>
-                  <span className="block text-[9px] font-bold uppercase tracking-[0.16em] text-[#F56900]">Form</span>
-                  <span className="mt-1 block font-display text-sm font-bold">Strategy into motion</span>
-                </div>
-                <div className="text-right">
-                  <span className="block text-[9px] font-bold uppercase tracking-[0.16em] text-[#F56900]">Field note</span>
-                  <span className="mt-1 block font-display text-sm font-bold">Built for complexity</span>
-                </div>
-              </div>
             </div>
           </motion.div>
         </div>
