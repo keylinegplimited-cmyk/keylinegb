@@ -54,8 +54,8 @@ export function KeylineReveal({
     <motion.div
       initial={{ opacity: 0, y: Math.min(y, 20) }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2, margin: '0px 0px -8% 0px' }}
-      transition={{ duration: 0.7, delay, ease: KEYLINE_EASE }}
+      viewport={{ once: false, amount: 0.16, margin: '0px 0px -10% 0px' }}
+      transition={{ duration: 0.8, delay, ease: KEYLINE_EASE }}
       className={className}
     >
       {children}
@@ -119,9 +119,9 @@ export function ScrollFocusReveal({
     offset: ['start 95%', 'start 45%'],
   });
 
-  const opacity = useTransform(scrollYProgress, [0, 1], [0.35, 1]);
-  const y = useTransform(scrollYProgress, [0, 1], [28, 0]);
-  const scale = useTransform(scrollYProgress, [0, 1], [0.985, 1]);
+  const opacity = useTransform(scrollYProgress, [0, 0.38, 1], [0, 1, 0.9]);
+  const y = useTransform(scrollYProgress, [0, 0.45, 1], [36, 0, -12]);
+  const scale = useTransform(scrollYProgress, [0, 0.45, 1], [0.975, 1, 0.99]);
 
   return (
     <motion.div
@@ -255,7 +255,7 @@ export function StaggerGrid({
     <motion.div
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.18, margin: '0px 0px -6% 0px' }}
+      viewport={{ once: false, amount: 0.16, margin: '0px 0px -8% 0px' }}
       variants={{
         hidden: {},
         visible: {
@@ -281,10 +281,12 @@ export function StaggerItem({
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: 16 },
+        hidden: { opacity: 0, y: 20, scale: 0.985, filter: 'blur(5px)' },
         visible: {
           opacity: 1,
           y: 0,
+          scale: 1,
+          filter: 'blur(0px)',
           transition: { duration: 0.6, ease: KEYLINE_EASE },
         },
       }}
