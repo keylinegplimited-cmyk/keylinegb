@@ -45,7 +45,7 @@ export function OperationsAndExpansionSection() {
       {/* OUR OPERATION: Open Unboxed 3x2 Grid directly on Warm Cream */}
       <section
         id="operations"
-        className="border-t border-[#E8E1D3] bg-[#FAF7F2]/70 backdrop-blur-[2px] py-20 sm:py-28"
+        className="border-t border-[#E8E1D3] bg-[#FAF7F2] py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <KeylineReveal>

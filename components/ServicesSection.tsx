@@ -49,7 +49,7 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="border-t border-[#E8E1D3] bg-white/75 backdrop-blur-[2px] py-20 sm:py-28"
+      className="border-t border-[#E8E1D3] bg-white py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <KeylineReveal>

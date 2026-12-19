@@ -20,7 +20,7 @@ export function LeadershipAndCtaSection() {
       {/* EXECUTIVE LEADERSHIP & TEAM (Open Editorial Portraits, No Outer Boxes) */}
       <section
         id="team"
-        className="border-t border-[#E8E1D3] bg-[#FAF7F2]/70 backdrop-blur-[2px] py-20 sm:py-28"
+        className="border-t border-[#E8E1D3] bg-[#FAF7F2] py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <KeylineReveal>
@@ -123,7 +123,7 @@ export function LeadershipAndCtaSection() {
       </section>
 
       {/* FULL-BLEED LIGHT CONVERSION BAND (Alternates cleanly before Deep Midnight Footer) */}
-      <section className="relative overflow-hidden border-t border-[#E8E1D3] bg-white/75 backdrop-blur-[2px] py-20 text-[#121C32] sm:py-24">
+      <section className="relative overflow-hidden border-t border-[#E8E1D3] bg-white py-20 text-[#121C32] sm:py-24">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#F56900]/[0.07] blur-3xl"

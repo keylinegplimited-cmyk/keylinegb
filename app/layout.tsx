@@ -41,12 +41,11 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-screen bg-[#FAF7F2] text-[#121C32] antialiased selection:bg-[#F56900] selection:text-white flex flex-col">
         <MotionProvider>
-          <div className="site-backdrop" aria-hidden="true" />
           <ScrollKeyline />
           <Navbar />
           <main className="relative z-10 flex-1">{children}</main>
           <Footer />
-          
+          <UnderConstructionOverlay/>
         </MotionProvider>
       </body>
     </html>

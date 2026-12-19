@@ -29,7 +29,7 @@ export function AboutAndValuesSection() {
     PAID_AI_VALUES.find((v) => v.id === selectedValueId) ?? PAID_AI_VALUES[0];
 
   return (
-    <section id="about" className="bg-[#FAF7F2]/70 backdrop-blur-[2px] py-20 sm:py-28">
+    <section id="about" className="bg-[#FAF7F2] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* About Us & Our Story Split */}
         <div className="grid gap-12 lg:grid-cols-12 lg:items-center">

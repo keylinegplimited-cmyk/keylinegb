@@ -48,7 +48,27 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-r from-[#FAF7F2]/60 via-[#FAF7F2]/30 to-[#FAF7F2]/10 pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <section className="relative overflow-hidden bg-[#FAF7F2] pt-12 pb-16 sm:pt-20 sm:pb-24">
+      {/* Hero-only corporate consulting backdrop */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <Image
+          src="/images/site-backdrop.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-right saturate-[0.92]"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(105deg, rgba(250, 247, 242, 0.88) 0%, rgba(250, 247, 242, 0.68) 48%, rgba(250, 247, 242, 0.34) 100%)',
+          }}
+        />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#FAF7F2]/80 to-transparent" />
+      </div>
+
       {/* Flowing architectural circular backdrop with scroll parallax */}
       <ScrollParallax
         offset={42}
