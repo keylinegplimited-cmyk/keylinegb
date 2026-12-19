@@ -46,7 +46,7 @@ export default function RootLayout({
           <Navbar />
           <main className="relative z-10 flex-1">{children}</main>
           <Footer />
-          <UnderConstructionOverlay />
+          
         </MotionProvider>
       </body>
     </html>
