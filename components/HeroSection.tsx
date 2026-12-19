@@ -48,7 +48,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F2] pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <section className="relative overflow-hidden bg-[#FAF7F2]/90 pt-12 pb-16 sm:pt-20 sm:pb-24">
       {/* Flowing architectural circular backdrop with scroll parallax */}
       <ScrollParallax
         offset={42}
@@ -75,9 +75,9 @@ export function HeroSection() {
               transition={{ duration: 0.7, delay: 0.08, ease: KEYLINE_EASE }}
               className="font-display text-[42px] font-extrabold leading-[1.03] tracking-[-0.038em] text-[#121C32] sm:text-[56px] xl:text-[64px]"
             >
-              Turning Fragmented Markets Into{' '}
+              Building People. Transforming Businesses.{' '}
               <span className="relative inline-block text-[#F56900]">
-                Reliable Growth
+                Driving Growth.
                 <motion.span
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
@@ -108,8 +108,10 @@ export function HeroSection() {
               transition={{ duration: 0.65, delay: 0.16, ease: KEYLINE_EASE }}
               className="mt-6 max-w-2xl text-base leading-relaxed text-[#646D7A] sm:text-lg"
             >
-              Strategy, partnerships, and disciplined execution for businesses
-              building stronger operations and more reliable growth across Africa.
+              We are a strategic Human Resources and Business Consulting firm
+              committed to helping organisations attract exceptional talent,
+              optimise workforce performance, strengthen business operations,
+              and achieve sustainable growth.
             </motion.p>
 
             {/* Venom Gooey Primary CTA & Secondary Link */}

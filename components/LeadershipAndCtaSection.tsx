@@ -9,22 +9,18 @@ import {
   KeylineReveal,
   ScrollFocusReveal,
   ScrollParallax,
-  StaggerGrid,
-  StaggerItem,
 } from '@/components/MotionPrimitives';
 import { VenomButton } from '@/components/VenomButton';
 
 export function LeadershipAndCtaSection() {
   const managingPartner =
     TEAM_MEMBERS.find((m) => m.featured) ?? TEAM_MEMBERS[0];
-  const otherMembers = TEAM_MEMBERS.filter((m) => m.id !== managingPartner.id);
-
   return (
     <>
       {/* EXECUTIVE LEADERSHIP & TEAM (Open Editorial Portraits, No Outer Boxes) */}
       <section
         id="team"
-        className="border-t border-[#E8E1D3] bg-[#FAF7F2] py-20 sm:py-28"
+        className="border-t border-[#E8E1D3] bg-[#FAF7F2]/90 py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <KeylineReveal>
@@ -38,8 +34,8 @@ export function LeadershipAndCtaSection() {
                 </h2>
               </div>
               <p className="max-w-xl text-sm leading-relaxed text-[#646D7A] sm:text-base">
-                Seasoned commercial strategists, key-account leaders, and
-                hands-on field supervisors guiding daily revenue execution.
+                Meet the person leading Keyline Growth Partners’ people,
+                workforce, and business transformation work.
               </p>
             </div>
             <ArchitecturalRule className="mt-6 mb-14" />
@@ -123,42 +119,11 @@ export function LeadershipAndCtaSection() {
             </div>
           </KeylineReveal>
 
-          {/* Team Partners & Supervisors (Open Columns) */}
-          <StaggerGrid className="mt-16 grid gap-12 border-t border-[#E8E1D3] pt-14 md:grid-cols-2">
-            {otherMembers.map((member) => (
-              <StaggerItem key={member.id}>
-                <div className="group flex flex-col gap-6 sm:flex-row sm:items-start">
-                  <div className="relative h-56 w-48 shrink-0 overflow-hidden rounded-[28px] rounded-tl-[72px] shadow-framer">
-                    <Image
-                      src={member.image}
-                      alt={`${member.name}, ${member.role}`}
-                      fill
-                      className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="pt-1">
-                    <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#F56900]">
-                      {member.role}
-                    </span>
-                    <h3 className="mt-1 font-display text-2xl font-extrabold text-[#121C32]">
-                      {member.name}
-                    </h3>
-                    <p className="mt-1 text-xs font-semibold text-[#001773]">
-                      {member.subtitle}
-                    </p>
-                    <p className="mt-3 text-sm leading-relaxed text-[#646D7A]">
-                      {member.bio}
-                    </p>
-                  </div>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerGrid>
         </div>
       </section>
 
       {/* FULL-BLEED LIGHT CONVERSION BAND (Alternates cleanly before Deep Midnight Footer) */}
-      <section className="relative overflow-hidden border-t border-[#E8E1D3] bg-white py-20 text-[#121C32] sm:py-24">
+      <section className="relative overflow-hidden border-t border-[#E8E1D3] bg-white/90 py-20 text-[#121C32] sm:py-24">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#F56900]/[0.07] blur-3xl"

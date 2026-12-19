@@ -69,7 +69,7 @@ export const BRAND_INFO = {
   country: 'Nigeria',
   phoneDisplay: '08035259620',
   phoneInternational: '+234 803 525 9620',
-  primaryEmail: 'Olumide@keylinegroup.com.ng',
+  primaryEmail: 'o.owoeye@keylinegroup.com.ng',
   corporateEmail: 'keylinegrowthpartnerslimited@gmail.com',
   website: 'https://keylinegroup.com.ng',
 } as const;
@@ -83,9 +83,9 @@ export const HERO_METRICS = [
 
 export const ABOUT_STORY = {
   aboutHeadline:
-    'Turning Fragmented Markets Into Reliable Growth',
+    'Building People. Transforming Businesses. Driving Growth.',
   aboutCopy:
-    'Keyline Growth Partners Limited helps ambitious businesses turn market complexity into sustainable growth. We bring together strategy, partnerships, execution, and growth support to build stronger commercial operations across Africa. Founded in 2023, Keyline has grown from a Nigerian origin into a platform built for the continent.',
+    'We are a strategic Human Resources and Business Consulting firm committed to helping organisations attract exceptional talent, optimise workforce performance, strengthen business operations, and achieve sustainable growth. Through innovative HR solutions, strategic workforce management, talent development, and business advisory services, we empower organisations to build stronger teams and create lasting business impact.',
   aboutDiscipline:
     'At the core of Keyline’s model is daily discipline: our operation is backed by CRM and sales-tracking technology, and guided by our PAID-AI values, becoming a trusted execution partner for corporates and MSMEs alike.',
   storyParagraphs: [
@@ -98,7 +98,7 @@ export const ABOUT_STORY = {
 
 export const MISSION_VISION = {
   mission:
-    'We help clients make better market decisions, build capable teams and partnerships, strengthen operations, and grow revenue without unnecessary cost or risk.',
+    'To empower businesses to grow by providing reliable workforce solutions and practical business support.',
   vision:
     "To be the most trusted growth partner for businesses navigating Africa's fragmented markets.",
 } as const;
@@ -369,28 +369,12 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'olumide',
     name: 'Dr. Olumide Owoeye',
-    role: 'Managing Partner',
-    subtitle: 'Ph.D. Economics · Commercial Strategy & Growth',
-    bio: 'A seasoned sales expert and Commercial Strategy professional with a Ph.D. in Economics and extensive experience in business development, sales strategy, client acquisition, strategic partnerships, and workforce solutions. Skilled in stakeholder engagement, market development, solution selling, proposal development, and pipeline management.',
+    role: 'Business Consultant',
+    subtitle: 'HR & Workforce Solutions Strategist · Business Development & Growth Advisor',
+    bio: 'Dr. Olumide Owoeye is a seasoned Business Consultant and Commercial Strategy Professional with a Ph.D. in Economics and extensive experience in business transformation, human resource consulting, workforce solutions, business development, and organisational growth. He specialises in developing strategic business solutions, optimising workforce performance, strengthening organisational structures, driving market expansion, and building strategic partnerships. His expertise spans HR advisory, talent acquisition, manpower outsourcing, performance management, stakeholder engagement, commercial strategy, and business growth consulting. With a strong understanding of business dynamics and organisational challenges, he partners with businesses to identify operational gaps, develop practical solutions, enhance productivity, and achieve sustainable business growth.',
     markets: ['Nigeria', 'Ghana', 'Liberia', 'Kenya', 'Netherlands'],
     image: '/team/olumide.jpg',
     featured: true,
-  },
-  {
-    id: 'tolulope',
-    name: 'Tolulope',
-    role: 'Sales Business Partner',
-    subtitle: 'Key Account Management & Revenue Growth',
-    bio: 'An accomplished Sales Business Partner with decades of experience in sales management, account management, client relationship development, and sustainable revenue growth. Brings strong commercial insight and a results-driven approach to helping organisations achieve business objectives.',
-    image: '/team/tolulope.jpg',
-  },
-  {
-    id: 'olayemi',
-    name: 'Olayemi Tejuoso',
-    role: 'Field Sales Supervisor',
-    subtitle: 'Field Operations & Sales Performance Management',
-    bio: 'An experienced Field Sales Supervisor skilled in supervising sales activities, coordinating field teams, monitoring execution on the ground, supporting teams to achieve targets, and identifying opportunities for market growth.',
-    image: '/team/olayemi.jpg',
   },
 ];
 

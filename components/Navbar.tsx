@@ -9,11 +9,11 @@ import { BRAND_INFO } from '@/lib/brand-data';
 import { KEYLINE_EASE } from '@/components/MotionPrimitives';
 
 const NAV_LINKS = [
+  { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
-  { label: 'Services', href: '/services' },
-  { label: 'Operations', href: '/operations' },
-  { label: 'Leadership', href: '/leadership' },
-  { label: 'Clients', href: '/#clients' },
+  { label: 'Core Solutions', href: '/services' },
+  { label: 'Events', href: '/events' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export function KeylineMark({ compact = false }: { compact?: boolean }) {

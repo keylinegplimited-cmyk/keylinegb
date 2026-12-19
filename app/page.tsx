@@ -3,7 +3,6 @@ import { ClientsMarquee } from '@/components/ClientsMarquee';
 import { AboutAndValuesSection } from '@/components/AboutAndValuesSection';
 import { ServicesSection } from '@/components/ServicesSection';
 import { OperationsAndExpansionSection } from '@/components/OperationsAndExpansionSection';
-import { LeadershipAndCtaSection } from '@/components/LeadershipAndCtaSection';
 
 export default function HomePage() {
   return (
@@ -13,7 +12,6 @@ export default function HomePage() {
       <AboutAndValuesSection />
       <ServicesSection />
       <OperationsAndExpansionSection />
-      <LeadershipAndCtaSection />
     </>
   );
 }

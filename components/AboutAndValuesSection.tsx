@@ -29,7 +29,7 @@ export function AboutAndValuesSection() {
     PAID_AI_VALUES.find((v) => v.id === selectedValueId) ?? PAID_AI_VALUES[0];
 
   return (
-    <section id="about" className="bg-[#FAF7F2] py-20 sm:py-28">
+    <section id="about" className="bg-[#FAF7F2]/90 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* About Us & Our Story Split */}
         <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
@@ -146,8 +146,8 @@ export function AboutAndValuesSection() {
               className="relative mx-auto max-w-md lg:max-w-none"
             >
               <LiquidArchImage
-                src="/images/86f721ff-fda5-41ec-bcbf-571fc0a6bb56.JPG"
-                alt="Keyline field sales and activation team in branded orange visibility gear"
+                src="/team/newteam.jpeg"
+                alt="Keyline Growth Partners team"
                 badge="Ground-Level Execution"
                 quote="Disciplined execution on the ground, not just strategy on paper, is what actually grows a brand’s market share."
               />

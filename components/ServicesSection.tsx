@@ -46,7 +46,7 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="border-t border-[#E8E1D3] bg-white py-20 sm:py-28"
+      className="border-t border-[#E8E1D3] bg-white/90 py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <KeylineReveal>
@@ -64,6 +64,12 @@ export function ServicesSection() {
               businesses make better decisions, strengthen operations, expand
               distribution, and grow sustainably.
             </p>
+            <Link
+              href="/operations"
+              className="inline-flex items-center gap-2 text-xs font-bold text-[#001773] transition-colors hover:text-[#F56900]"
+            >
+              Explore operations <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
           <ArchitecturalRule className="mt-6 mb-12" />
         </KeylineReveal>

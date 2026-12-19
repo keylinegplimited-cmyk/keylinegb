@@ -52,33 +52,28 @@ export function Footer() {
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
               <li>
-                <Link href="/#about" className="hover:text-white transition-colors">
-                  About & Story
+                <Link href="/about" className="hover:text-white transition-colors">
+                  About
                 </Link>
               </li>
               <li>
-                <Link href="/#values" className="hover:text-white transition-colors">
-                  Mission, Vision & PAID-AI
+                <Link href="/services" className="hover:text-white transition-colors">
+                  Core Solutions
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="hover:text-white transition-colors">
-                  Commercial Growth Systems
+                <Link href="/events" className="hover:text-white transition-colors">
+                  Events & Highlights
                 </Link>
               </li>
               <li>
-                <Link href="/#operations" className="hover:text-white transition-colors">
-                  Nationwide Operations
-                </Link>
-              </li>
-              <li>
-                <Link href="/#team" className="hover:text-white transition-colors">
-                  Executive Leadership
+                <Link href="/operations" className="hover:text-white transition-colors">
+                  Operations
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="text-[#F56900] font-semibold hover:underline">
-                  Contact & Proposals
+                  Contact
                 </Link>
               </li>
             </ul>
