@@ -11,7 +11,7 @@ export function ClientsMarquee() {
   return (
     <section
       id="clients"
-      className="border-y border-[#E8E1D3] bg-white/90 py-12 sm:py-14 overflow-hidden"
+      className="border-y border-[#E8E1D3] bg-white/75 backdrop-blur-[2px] py-12 sm:py-14 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <KeylineReveal className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">

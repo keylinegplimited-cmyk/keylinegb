@@ -50,7 +50,7 @@ const EVENT_IMAGES = [
 
 export default function EventsPage() {
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F2]/90 py-20 sm:py-28">
+    <section className="relative overflow-hidden bg-[#FAF7F2]/70 backdrop-blur-[2px] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="max-w-3xl">
           <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#F56900]">

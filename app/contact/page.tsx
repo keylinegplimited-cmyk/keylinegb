@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F2] py-14 sm:py-20">
+    <section className="relative overflow-hidden bg-[#FAF7F2]/75 backdrop-blur-[2px] py-14 sm:py-20">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-32 -top-32 h-[500px] w-[500px] rounded-full border border-[#E8E1D3]/70 bg-[#F56900]/[0.03]"

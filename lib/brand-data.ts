@@ -6,6 +6,11 @@ export interface PaidValue {
   detail: string;
 }
 
+export interface ServiceSubItem {
+  label: string;
+  description: string;
+}
+
 export interface ServiceOffering {
   id: string;
   title: string;
@@ -13,6 +18,7 @@ export interface ServiceOffering {
   category: string;
   metric: string;
   summary: string;
+  subServices?: ServiceSubItem[];
   deliverables: string[];
 }
 
@@ -85,9 +91,15 @@ export const ABOUT_STORY = {
   aboutHeadline:
     'Building People. Transforming Businesses. Driving Growth.',
   aboutCopy:
-    'We are a strategic Human Resources and Business Consulting firm committed to helping organisations attract exceptional talent, optimise workforce performance, strengthen business operations, and achieve sustainable growth. Through innovative HR solutions, strategic workforce management, talent development, and business advisory services, we empower organisations to build stronger teams and create lasting business impact.',
+    'Keyline Growth Partners Limited is a human capital and business solutions company dedicated to helping organisations build strong, productive and sustainable operations. We combine outsourcing, recruitment, consulting, and training and development to give our clients one dependable partner for their people and process needs.',
   aboutDiscipline:
-    'At the core of Keyline’s model is daily discipline: our operation is backed by CRM and sales-tracking technology, and guided by our PAID-AI values, becoming a trusted execution partner for corporates and MSMEs alike.',
+    'We understand that growth depends on having the right people, the right skills and the right systems in place. That is why we go beyond simply supplying services. We take an active role in managing, supporting and improving the work we deliver, so our clients can see real results.',
+  whyPartnerPoints: [
+    'Hands-on management and support, not just placement',
+    'Skilled, well-screened and well-trained people',
+    'Clear communication and accountability at every stage',
+    'Solutions tailored to your business goals',
+  ],
   storyParagraphs: [
     'Since its founding in 2023, Keyline Growth Partners Limited has grown into a trusted growth partner for businesses across Africa, supporting client brands spanning FMCG, agro-allied, fintech, and consumer goods sectors.',
     'What began as a small team managing a handful of field accounts has scaled into a nationwide operation driven by a simple conviction: that disciplined execution on the ground, not just strategy on paper, is what actually grows a brand’s market share.',
@@ -199,81 +211,74 @@ export const OPERATION_PILLARS: OperationPillar[] = [
   },
 ];
 
+export const SERVICES_SECTION_COPY = {
+  eyebrow: 'Four Core Services',
+  intro:
+    'At Keyline Growth Partners Limited, we help businesses grow by taking care of their people, processes and performance. Our four core services are built to give you reliable support, so you can focus on what you do best.',
+  cta: 'Partner with Keyline Growth Partners Limited today. Contact us to find out how we can support your business.',
+} as const;
+
 export const SERVICES: ServiceOffering[] = [
   {
-    id: 'field-sales',
-    title: 'Field Market Execution',
-    shortTitle: 'Field Sales',
-    category: 'Ground Execution',
-    metric: '6/6 Geopolitical Zones',
+    id: 'outsourcing',
+    title: 'Outsourcing',
+    shortTitle: 'Outsourcing',
+    category: 'Core Service 01',
+    metric: 'Payroll · Sales & Manpower · BPO',
     summary:
-      'We recruit, deploy, and supervise dedicated field sales executives who penetrate open markets, distributor hubs, and retail outlets on your behalf.',
+      'Run leaner without losing quality. We manage the day-to-day work behind your operations so your team can stay focused on strategy and growth.',
+    subServices: [
+      {
+        label: 'Payroll Management',
+        description:
+          'accurate, timely and compliant payroll, handled from start to finish.',
+      },
+      {
+        label: 'Sales and Manpower Outsourcing',
+        description:
+          'trained, managed field and sales teams deployed to meet your targets.',
+      },
+      {
+        label: 'Business Process Outsourcing (BPO)',
+        description:
+          'efficient handling of your non-core functions, from customer service to back-office support.',
+      },
+    ],
     deliverables: [
-      'Territory & route-to-market coverage across complex African markets',
-      'Van sales and retailer-to-retailer market expansion',
-      'Daily outlet call tracking, cash reconciliation & stock audits',
-      'Distributor relationship management & order fulfillment',
+      'Payroll Management: accurate, timely and compliant payroll, handled from start to finish.',
+      'Sales and Manpower Outsourcing: trained, managed field and sales teams deployed to meet your targets.',
+      'Business Process Outsourcing (BPO): efficient handling of your non-core functions, from customer service to back-office support.',
     ],
   },
   {
-    id: 'telesales',
-    title: 'Remote Market Conversion',
-    shortTitle: 'Telesales',
-    category: 'Remote Conversion',
-    metric: 'High-Frequency Re-orders',
+    id: 'recruitment',
+    title: 'Recruitment',
+    shortTitle: 'Recruitment',
+    category: 'Core Service 02',
+    metric: 'Professional & Skilled Talent',
     summary:
-      'Phone-based sales specialists who extend your commercial reach beyond physical field visits, driving rapid re-orders, distributor follow-ups, and reactivation.',
-    deliverables: [
-      'Structured outbound reorder & reactivation campaigns',
-      'Inbound trade inquiry conversion and order capture',
-      'CRM-logged call outcomes and pipeline reporting',
-      'Seamless handoff with regional field reps and distributors',
-    ],
+      'The right people make the difference. We source, screen and place professional and skilled talent who match your needs and fit your culture, so you hire with confidence and fill roles faster.',
+    deliverables: [],
   },
   {
-    id: 'spo',
-    title: 'Commercial Workforce Management',
-    shortTitle: 'Sales Process (SPO)',
-    category: 'End-to-End Workforce',
-    metric: '7-Stage Governance',
+    id: 'consulting',
+    title: 'Consulting',
+    shortTitle: 'Consulting',
+    category: 'Core Service 03',
+    metric: 'Structure · People · Operations',
     summary:
-      'Complete ownership of your external commercial workforce, removing HR friction, compliance overhead, and operational drag while keeping performance transparent.',
-    deliverables: [
-      'End-to-end sales recruitment, replacement & background checks',
-      'Structured onboarding, sales training & KPI coaching',
-      'Staff management & full payroll administration',
-      'Continuous sales performance management & reporting',
-    ],
+      'We offer practical, results-driven advice on how to improve your business structure, people management and operations. Our consultants work with you to find the gaps, shape workable solutions and put them into action.',
+    deliverables: [],
   },
   {
-    id: 'merchandising',
-    title: 'Merchandising & Retail Presence',
-    shortTitle: 'Merchandising',
-    category: 'In-Store Visibility',
-    metric: 'Shelf & Brand Presence',
+    id: 'training-development',
+    title: 'Training and Development',
+    shortTitle: 'Training & Development',
+    category: 'Core Service 04',
+    metric: 'Tailored Workforce Programmes',
     summary:
-      'In-store brand visibility and retail execution teams ensuring your SKUs stay well-stocked, properly positioned, and prominent at the point of purchase.',
-    deliverables: [
-      'Planogram compliance, shelf-share expansion & POS placement',
-      'Stock-level verification & out-of-stock prevention',
-      'Promotional activation & price-tag accuracy checks',
-      'Photo-verified CRM visibility audits per retail outlet',
-    ],
-  },
-  {
-    id: 'advisory',
-    title: 'Sales Advisory & Commercial Playbooks',
-    shortTitle: 'Sales Advisory',
-    category: 'Strategy & MSMEs',
-    metric: 'Structured Playbooks',
-    summary:
-      'Structured sales playbooks and commercial advisory built from ground-level execution, tailored for corporate organisations and growth-focused MSMEs.',
-    deliverables: [
-      'Bespoke sales playbooks & compensation structure design',
-      'Distributor channel structuring & market-access frameworks',
-      'MSME commercial readiness & route-to-market design',
-      'Executive pipeline diagnostics & sales leadership advisory',
-    ],
+      'We equip your workforce with the skills, knowledge and confidence to perform at their best. Our programmes are tailored to your goals and build a stronger, more capable team.',
+    deliverables: [],
   },
 ];
 

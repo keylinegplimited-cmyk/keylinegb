@@ -8,13 +8,16 @@ import {
   ArrowUpRight,
   Briefcase,
   CheckCircle2,
-  Headphones,
+  GraduationCap,
   Layers,
-  Target,
   TrendingUp,
-  Users,
+  UserCheck,
 } from 'lucide-react';
-import { FIELD_PROOF_GALLERY, SERVICES } from '@/lib/brand-data';
+import {
+  FIELD_PROOF_GALLERY,
+  SERVICES,
+  SERVICES_SECTION_COPY,
+} from '@/lib/brand-data';
 import {
   ArchitecturalRule,
   KEYLINE_EASE,
@@ -22,20 +25,20 @@ import {
 } from '@/components/MotionPrimitives';
 
 const SERVICE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
-  'field-sales': Users,
-  telesales: Headphones,
-  spo: Briefcase,
-  merchandising: Target,
-  advisory: TrendingUp,
+  outsourcing: Briefcase,
+  recruitment: UserCheck,
+  consulting: TrendingUp,
+  'training-development': GraduationCap,
 };
 
 const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
-  'field-sales': { src: FIELD_PROOF_GALLERY[0].src, alt: 'Keyline field activation team working in market' },
-  telesales: { src: FIELD_PROOF_GALLERY[4].src, alt: 'Keyline commercial team planning and collaborating' },
-  spo: { src: FIELD_PROOF_GALLERY[1].src, alt: 'Keyline trade channel delivery and distribution' },
-  merchandising: { src: FIELD_PROOF_GALLERY[5].src, alt: 'Keyline retail visibility and brand activation' },
-  advisory: { src: FIELD_PROOF_GALLERY[3].src, alt: 'Keyline partnership engagement' },
+  outsourcing: { src: FIELD_PROOF_GALLERY[1].src, alt: 'Keyline operations and outsourcing delivery' },
+  recruitment: { src: FIELD_PROOF_GALLERY[4].src, alt: 'Keyline recruited talent and team collaboration' },
+  consulting: { src: FIELD_PROOF_GALLERY[3].src, alt: 'Keyline consulting and stakeholder engagement' },
+  'training-development': { src: FIELD_PROOF_GALLERY[0].src, alt: 'Keyline workforce training and development' },
 };
+
+const ROMAN_NUMERALS = ['i', 'ii', 'iii', 'iv', 'v'];
 
 export function ServicesSection() {
   const [selectedId, setSelectedId] = useState<string>(SERVICES[0].id);
@@ -46,23 +49,21 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="border-t border-[#E8E1D3] bg-white/90 py-20 sm:py-28"
+      className="border-t border-[#E8E1D3] bg-white/75 backdrop-blur-[2px] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <KeylineReveal>
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
               <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#F56900]">
-                Commercial Growth Systems
+                {SERVICES_SECTION_COPY.eyebrow}
               </span>
               <h2 className="mt-1 font-display text-3xl font-light tracking-tight text-[#121C32] sm:text-4xl">
                 OUR <strong className="font-extrabold">SERVICES</strong>
               </h2>
             </div>
             <p className="max-w-xl text-sm leading-relaxed text-[#646D7A] sm:text-base">
-              Integrated services built to help corporates and growth-stage
-              businesses make better decisions, strengthen operations, expand
-              distribution, and grow sustainably.
+              {SERVICES_SECTION_COPY.intro}
             </p>
             <Link
               href="/operations"
@@ -143,8 +144,8 @@ export function ServicesSection() {
               >
                 <div className="image-sheen relative mb-8 h-48 overflow-hidden rounded-[26px] bg-[#001773] sm:h-60">
                   <Image
-                    src={SERVICE_IMAGES[activeService.id].src}
-                    alt={SERVICE_IMAGES[activeService.id].alt}
+                    src={(SERVICE_IMAGES[activeService.id] ?? SERVICE_IMAGES.outsourcing).src}
+                    alt={(SERVICE_IMAGES[activeService.id] ?? SERVICE_IMAGES.outsourcing).alt}
                     fill
                     className="object-cover transition-transform duration-700 hover:scale-105"
                     sizes="(min-width: 1024px) 52vw, 100vw"
@@ -170,22 +171,48 @@ export function ServicesSection() {
                   {activeService.summary}
                 </p>
 
-                <div className="mt-8 border-t border-[#E8E1D3] pt-6">
-                  <p className="font-display text-xs font-extrabold uppercase tracking-[0.16em] text-[#001773]">
-                    Service Outcomes
-                  </p>
-                  <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
-                    {activeService.deliverables.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-2.5 border-b border-[#E8E1D3]/60 pb-3 text-sm font-medium leading-relaxed text-[#1A1E24]"
-                      >
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F56900]" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                {activeService.subServices && activeService.subServices.length > 0 ? (
+                  <div className="mt-8 border-t border-[#E8E1D3] pt-6">
+                    <p className="font-display text-xs font-extrabold uppercase tracking-[0.16em] text-[#001773]">
+                      What We Manage
+                    </p>
+                    <ul className="mt-4 space-y-3">
+                      {activeService.subServices.map((sub, idx) => (
+                        <li
+                          key={sub.label}
+                          className="flex items-start gap-3 border-b border-[#E8E1D3]/60 pb-3 text-sm leading-relaxed text-[#1A1E24]"
+                        >
+                          <span className="mt-0.5 font-display text-xs font-extrabold text-[#F56900] w-5 shrink-0">
+                            {ROMAN_NUMERALS[idx] ?? idx + 1}.
+                          </span>
+                          <span>
+                            <strong className="font-bold text-[#121C32]">
+                              {sub.label}:
+                            </strong>{' '}
+                            {sub.description}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : activeService.deliverables.length > 0 ? (
+                  <div className="mt-8 border-t border-[#E8E1D3] pt-6">
+                    <p className="font-display text-xs font-extrabold uppercase tracking-[0.16em] text-[#001773]">
+                      Service Outcomes
+                    </p>
+                    <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+                      {activeService.deliverables.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-2.5 border-b border-[#E8E1D3]/60 pb-3 text-sm font-medium leading-relaxed text-[#1A1E24]"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F56900]" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
 
                 <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
                   <span className="text-xs font-medium text-[#646D7A]">
@@ -204,6 +231,20 @@ export function ServicesSection() {
           </div>
         </div>
 
+        <KeylineReveal delay={0.1}>
+          <div className="mt-16 flex flex-col items-start justify-between gap-5 rounded-[28px] bg-[#FAF7F2] px-7 py-8 sm:flex-row sm:items-center sm:px-10">
+            <p className="max-w-2xl font-display text-base font-bold leading-snug text-[#121C32] sm:text-lg">
+              {SERVICES_SECTION_COPY.cta}
+            </p>
+            <Link
+              href="/contact"
+              className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-[#001773] px-6 py-3.5 font-display text-xs font-bold text-white transition-all hover:bg-[#F56900]"
+            >
+              <span>Contact Us</span>
+              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </Link>
+          </div>
+        </KeylineReveal>
       </div>
     </section>
   );

@@ -48,7 +48,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F2]/90 pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <section className="relative overflow-hidden bg-gradient-to-r from-[#FAF7F2]/60 via-[#FAF7F2]/30 to-[#FAF7F2]/10 pt-12 pb-16 sm:pt-20 sm:pb-24">
       {/* Flowing architectural circular backdrop with scroll parallax */}
       <ScrollParallax
         offset={42}
@@ -102,17 +102,25 @@ export function HeroSection() {
               ))}
             </motion.div>
 
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.16, ease: KEYLINE_EASE }}
-              className="mt-6 max-w-2xl text-base leading-relaxed text-[#646D7A] sm:text-lg"
+              className="mt-6 max-w-2xl space-y-4 text-base leading-relaxed text-[#2E3746] sm:text-lg"
             >
-              We are a strategic Human Resources and Business Consulting firm
-              committed to helping organisations attract exceptional talent,
-              optimise workforce performance, strengthen business operations,
-              and achieve sustainable growth.
-            </motion.p>
+              <p>
+                We are a strategic Human Resources and Business Consulting firm
+                committed to helping organisations attract exceptional talent,
+                optimise workforce performance, strengthen business operations,
+                and achieve sustainable growth.
+              </p>
+              <p>
+                Through innovative HR solutions, strategic workforce management,
+                talent development, and business advisory services, we empower
+                organisations to build stronger teams and create lasting
+                business impact.
+              </p>
+            </motion.div>
 
             {/* Venom Gooey Primary CTA & Secondary Link */}
             <motion.div

@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Lightbulb, ShieldCheck, Target } from 'lucide-react';
+import { CheckCircle2, Lightbulb, ShieldCheck, Target } from 'lucide-react';
 import {
   ABOUT_STORY,
   FIELD_PROOF_GALLERY,
@@ -29,7 +29,7 @@ export function AboutAndValuesSection() {
     PAID_AI_VALUES.find((v) => v.id === selectedValueId) ?? PAID_AI_VALUES[0];
 
   return (
-    <section id="about" className="bg-[#FAF7F2]/90 py-20 sm:py-28">
+    <section id="about" className="bg-[#FAF7F2]/70 backdrop-blur-[2px] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* About Us & Our Story Split */}
         <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
@@ -111,6 +111,22 @@ export function AboutAndValuesSection() {
                   <p className="text-base leading-relaxed text-[#646D7A]">
                     {ABOUT_STORY.aboutDiscipline}
                   </p>
+                  <div className="border-t border-[#E8E1D3] pt-5">
+                    <h3 className="font-display text-sm font-extrabold uppercase tracking-[0.14em] text-[#001773]">
+                      Why Partner with Us?
+                    </h3>
+                    <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                      {ABOUT_STORY.whyPartnerPoints.map((point) => (
+                        <li
+                          key={point}
+                          className="flex items-start gap-2.5 text-sm font-medium leading-relaxed text-[#1A1E24]"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F56900]" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </motion.div>
               ) : (
                 <motion.div
